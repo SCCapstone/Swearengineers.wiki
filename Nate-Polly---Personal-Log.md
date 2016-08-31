@@ -1,0 +1,1 @@
+Week of August 29th - We met in library and completed the first milestone
