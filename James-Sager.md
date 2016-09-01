@@ -1,1 +1,0 @@
-First meeting and first fun.
