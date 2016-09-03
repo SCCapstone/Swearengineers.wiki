@@ -8,7 +8,7 @@ Today, we hope to voice some of our ideas and ask a few questions that will help
 
 Currently, we’re assuming that you need the ability to individually load problems and solutions into the database because it would allow any instructor to compose problems.  Because of the general format of math problems, we are considering an interface that works with LaTeX, but also allows an easier method of input that has push buttons.
 
-### [**Example Teacher Interface**](https://www.codecogs.com/latex/eqneditor.php)
+### [**Example Instructor Interface**](https://www.codecogs.com/latex/eqneditor.php)
 
 [LaTeX](https://en.wikipedia.org/wiki/LaTeX) is a universal and common way of writing math problems in code.  Because it’s so common, it will probably offer instructors the _most_ flexibility.
 
