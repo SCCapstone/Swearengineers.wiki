@@ -2,7 +2,7 @@
 &nbsp;
 # Hello!
 ___
-We're the SwearEngineers from the University of South Carolina.  The group's name is a reference to the building where we take most of our classes, [Swearingen Engineering Center](http://wikimapia.org/10523/Swearingen-Engineering-Center), and the building's top donator, [John E. Swearingen](http://www.nytimes.com/2007/09/18/business/18swearingen.html?_r=0).
+We're the SwearEngineers from the University of South Carolina.  The group's name is a reference to the building where we take most of our classes, [Swearingen Engineering Center](http://wikimapia.org/10523/Swearingen-Engineering-Center), as well as the building's top donator, [John E. Swearingen](http://www.nytimes.com/2007/09/18/business/18swearingen.html?_r=0).
 
 Today, we hope to voice some of our ideas and ask a few questions that will help us all get a better idea of this project.  We're excited to begin work on your Math Quizzes Application!
 
