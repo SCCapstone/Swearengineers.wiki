@@ -2,22 +2,24 @@
 &nbsp;
 # Hello!
 ___
-We're the Swearengineers from the University of South Carolina.  The group's name is a reference to the building where we take most of our classes:  [Swearingen Engineering Center](http://wikimapia.org/10523/Swearingen-Engineering-Center), and the building's top donator [John E. Swearingen](http://www.nytimes.com/2007/09/18/business/18swearingen.html?_r=0).
+We're the Swearengineers from the University of South Carolina.  The group's name is a reference to the building where we take most of our classes, [Swearingen Engineering Center](http://wikimapia.org/10523/Swearingen-Engineering-Center), and the building's top donator [John E. Swearingen](http://www.nytimes.com/2007/09/18/business/18swearingen.html?_r=0).
 
-Today, we hope to voice some of our ideas and ask a few questions that will help us all get a better idea of this project.  We're excited to begin work on your Math Quizzes application.
+Today, we hope to voice some of our ideas and ask a few questions that will help us all get a better idea of this project.  We're excited to begin work on your Math Quizzes application!
 
-Currently, we’re assuming that you want to load these problems and solutions into the database individually because it would allow any teacher to compose problems.  Because of the general format of math problems, we are considering an interface that works with LaTeX, but also allows an easier method of input that has push buttons.
+Currently, we’re assuming that you need the ability to individually load problems and solutions into the database because it would allow any instructor to compose problems.  Because of the general format of math problems, we are considering an interface that works with LaTeX, but also allows an easier method of input that has push buttons.
 
 ### [**Example Teacher Interface**](https://www.codecogs.com/latex/eqneditor.php)
 
-[LaTeX](https://en.wikipedia.org/wiki/LaTeX) is a universal and common way of writing math problems in code.  Because it’s so common, it will probably offer instructors the most flexibility:  *Aside* from this project, there are several apps that can be used to generate the LaTeX you’ll probably want in the database.  Here’s an example of a [3rd Party LaTeX Handriting Recognition Application]( http://webdemo.myscript.com/views/math.html) that a teacher might find useful.
+[LaTeX](https://en.wikipedia.org/wiki/LaTeX) is a universal and common way of writing math problems in code.  Because it’s so common, it will probably offer instructors the _most_ flexibility.
+
+_Aside_ from this project, there are several apps that can be used to generate the LaTeX you’ll probably want in the database.  Here’s an example of a [3rd Party LaTeX Handriting Recognition Application]( http://webdemo.myscript.com/views/math.html) that instructors may find useful.
 
 ### Questions
-* Do you have a teacher interface example that you feel would be more appropriate?
+* Do you already have example formats that you have planned for us to utilize other than LaTeX?
 
 * Do you have any comments or concerns about LaTeX?
 
-* Do you already have example formats that you have planned for us to utilize other than LaTeX?
+* Do you have a teacher interface example that you feel would be more appropriate?
 
 * Have you decided if this is a network application or a web app?
 
@@ -27,16 +29,15 @@ Currently, we’re assuming that you want to load these problems and solutions i
 
 _( You may want to run some of these questions by the person who administers the school network.)_
 
-* If this will be a network application, is there any network infrastructure we
-should be aware of?
+* If this will be a network application, is there any network infrastructure we should be aware of?
 
 * Do you have any comments, questions or concerns regarding any programming languages we may consider using?  _For example, the use of Visual Basic would confine the application to the Microsoft environment._
 
 * Any other questions for the team?
 
-Feel free to submit your responses to these questions at your leisure, but bear in mind the sooner you respond, the sooner we can get started in the right direction.
+Feel free to submit your responses to these questions at your leisure, but bear in mind the sooner you respond, the sooner we can get started in the right direction.  If you have the opportunity, please send a brief reply when you get this, only to assure the team you've received our message.
 
-To avoid confusion and dilemmas being buried in inboxes during finals week, it's probably best that any correspondence is emailed to the entire team.  That way we're all aware of any issues.
+To avoid confusion and dilemmas being buried in inboxes during finals week, it's probably best that any correspondence is emailed to the entire team.  We've supplied an address below that will forward your messages to the entire team.  That way we're all aware of any issues.
 
 ### We look forward to working with you!
 &nbsp;
@@ -46,13 +47,11 @@ All the Best,
 
 &nbsp;
 
-### **The Swearengineers**
-* James
-* Jory
-* Nate
-* Matthew
-* Austin
+![](http://classnotes.net16.net/img/image_of_emailSig.png)
 
-sagerje@email.sc.edu; pettitbj@email.sc.edu; npolly@email.sc.edu; moskowim@email.sc.edu; napolija@email.sc.edu;
+Individual Email Addresses:
+&nbsp;
+
+napolija@email.sc.edu; sagerje@email.sc.edu; pettitbj@email.sc.edu; moskowim@email.sc.edu; npolly@email.sc.edu; 
 
 ![](https://giving.sc.edu/UserFiles/usc/Images/Engineering-Sweringen.jpg)
