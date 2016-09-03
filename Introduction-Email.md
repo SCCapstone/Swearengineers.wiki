@@ -10,16 +10,19 @@ Currently, we’re assuming that you need the ability to individually load probl
 
 ### [**Example Instructor Interface**](https://www.codecogs.com/latex/eqneditor.php)
 
-[LaTeX](https://en.wikipedia.org/wiki/LaTeX) is a universal and common way of writing math problems in code.  Because it’s so common, it will probably offer instructors the _most_ flexibility.
+[LaTeX](https://en.wikipedia.org/wiki/LaTeX) is a universal and common way of writing math problems in code.  Because it’s so common, it will probably offer instructors the _most_ flexibility:
 
-_Aside_ from this project, there are several apps that can be used to generate the LaTeX you’ll probably want in the database.  Here’s an example of a [3rd Party LaTeX Handriting Recognition Application]( http://webdemo.myscript.com/views/math.html) that instructors may find useful.
+* Aside from _this_ project's interface, there are several apps that can be used to generate the LaTeX you’ll _probably_ want in the database.  Here’s an example of a [3rd Party LaTeX Handriting Recognition Application]( http://webdemo.myscript.com/views/math.html) that instructors may find useful.
 
-### Questions
+## Questions
+**_If you're unsure of a response for a particular question, it may be answered best by the person who administers the school network._**
+&nbsp;
+
 * Do you already have example formats that you have planned for us to utilize other than LaTeX?
 
-* Do you have any comments or concerns about LaTeX?
+* Do you have any comments or concerns about LaTeX in general?
 
-* Do you have a teacher interface example that you feel would be more appropriate?
+* Do you have a instructor interface example that you feel would be more appropriate?
 
 * Have you decided if this is a network application or a web app?
 
@@ -27,17 +30,16 @@ _Aside_ from this project, there are several apps that can be used to generate t
   - [MathJax with LaTeX Examples](https://www.mathjax.org/)
 &nbsp;
 
-_( You may want to run some of these questions by the person who administers the school network.)_
-
 * If this will be a network application, is there any network infrastructure we should be aware of?
 
-* Do you have any comments, questions or concerns regarding any programming languages we may consider using?  _For example, the use of Visual Basic would confine the application to the Microsoft environment._
+* Do you have any comments, questions, or concerns regarding any programming languages we may consider using?  
+  * _For example, the use of Visual Basic would confine the application to the Microsoft environment._
 
 * Any other questions for the team?
 
-Feel free to submit your responses to these questions at your leisure, but bear in mind the sooner you respond, the sooner we can get started in the right direction.  If you have the opportunity, please send a brief reply when you get this, only to assure the team you've received our message.
+Feel free to submit your responses to these questions at your leisure, but bear in mind the sooner you respond, the sooner the team can get started in the right direction.  If you have the opportunity, please send a brief reply when you get this, if only to assure the team you've received our message.
 
-To avoid confusion and dilemmas being buried in inboxes during finals week, it's probably best that any correspondence is emailed to the entire team.  We've supplied an address below that will forward your messages to the entire team.  That way we're all aware of any issues.
+To avoid confusion and dilemmas being buried in inboxes during finals week, it's probably best that any correspondence is emailed to all of us.  So, we've supplied an address below that will forward your messages to the entire team.  That way we're all aware of any issues.
 
 ### We look forward to working with you!
 &nbsp;
