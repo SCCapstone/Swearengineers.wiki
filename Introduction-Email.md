@@ -25,6 +25,7 @@ Currently, we’re assuming that you need the ability to individually load probl
 * Do you have a instructor interface example that you feel would be more appropriate?
 
 * Have you decided if this is a network application or a web app?
+ - Consider that a web app can run locally, but a changing from a network application decision to a web app at a later time will involve core changes to how the application works.  This will be time-consuming, and it's why the team slightly favors the web app option.
 
 * Do you have any comments about the possible use of MathJax in a web application?  
   - [MathJax with LaTeX Examples](https://www.mathjax.org/)
