@@ -39,7 +39,7 @@ Currently, we’re assuming that you need the ability to individually load probl
 
 Feel free to submit your responses to these questions at your leisure, but bear in mind the sooner you respond, the sooner the team can get started in the right direction.  If you have the opportunity, please send a brief reply when you get this, if only to assure the team you've received our message.
 
-To avoid confusion and dilemmas being buried in inboxes during finals week, it's probably best that any correspondence is emailed to all of us.  So, we've supplied an address below that will forward your messages to the entire team.  That way we're all aware of any issues.
+To avoid confusion and dilemmas being buried in inboxes during finals week, it's probably best that any correspondence is emailed to all of us.  So, we've supplied an address below that will forward your messages to the entire team.  That way we're **all** aware of any issues.
 
 ### We look forward to working with you!
 &nbsp;
