@@ -1,1 +1,5 @@
-Week of August 29th - We met in library and completed the first and second milestones.
+##September 5
+Added milestones to our github account. Added up to milestone 11
+
+##August 30
+We met in library and completed the first and second milestones.
