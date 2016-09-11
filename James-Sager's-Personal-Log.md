@@ -1,3 +1,17 @@
+##11 Sept
+Emailed client to address several concerns
+* __Security and Security Cost__
+** Considering the cost of ssl certificates and web security
+* __Batch Uploading Concept vs. Instructor Interface__
+** Which should we consider primary?
+** Which Should we work on first?
+* __Client has not decided on a web or desktop app__
+** Attempted to set up skype meeting with client on Tuesday to resolve this
+
+##6 Sept
+Group meeting
+* Reviewed introduction email I created on Sept 1 with team.
+
 ##3 Sept
 Created an email address for the client to respond to:  SwearEngineers@outlook.com
 * This address will simply forward messages to the entire team and make things simpler for the client.
