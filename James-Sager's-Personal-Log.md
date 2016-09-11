@@ -1,26 +1,52 @@
+&nbsp;
+
+&nbsp;
+
+------
 ##11 Sept
-Emailed client to address several concerns
+### Emailed client to address several concerns
 * __Security and Security Cost__
-** Considering the cost of ssl certificates and web security
+  * Considering the cost of ssl certificates and web security
 * __Batch Uploading Concept vs. Instructor Interface__
-** Which should we consider primary?
-** Which Should we work on first?
+  * Which should we consider primary?
+  * Which Should we work on first?
 * __Client has not decided on a web or desktop app__
-** Attempted to set up skype meeting with client on Tuesday to resolve this
+  * Attempted to set up skype meeting with client on Tuesday to resolve this
+&nbsp;
 
+&nbsp;
+
+------
 ##6 Sept
-Group meeting
+### Group meeting
 * Reviewed introduction email I created on Sept 1 with team.
+&nbsp;
 
+&nbsp;
+
+------
 ##3 Sept
-Created an email address for the client to respond to:  SwearEngineers@outlook.com
+### Created an email address for the client to respond to:  SwearEngineers@outlook.com
 * This address will simply forward messages to the entire team and make things simpler for the client.
-* Also created an email signature for this address
+* Created an email signature for this address
+* Team can access with pw: SCcapstone
+&nbsp;
 
+&nbsp;
+
+------
 ##1 Sept
-Created first revision of a "introduction email" for the client:  [HERE] (https://github.com/SCCapstone/Swearengineers/wiki/Introduction-Email)
-* _(also an initial text version uploaded to github)_
+### Created first revision of a "introduction email" for the client:  [HERE] (https://github.com/SCCapstone/Swearengineers/wiki/Introduction-Email)
 * The new Wiki page (markdown) will be able to be inserted into email with a browser extension.
+&nbsp;
 
+&nbsp;
+
+------
 ##30 Aug
-First meeting and first fun.
+* First meeting and first fun.
+&nbsp;
+
+&nbsp;
+
+------
