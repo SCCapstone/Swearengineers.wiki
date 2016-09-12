@@ -9,9 +9,10 @@ Contacted client via email, will video chat.
 
 App, incremental. 
 
-Will be a webapp, probably. http://hotframeworks.com/ Will use mathjax.
+Will be a webapp, probably. See http://hotframeworks.com/ for a list of frameworks.
+Will use mathjax.
 
-https://cloud.google.com/appengine/
+We have used https://cloud.google.com/appengine/
 
 For next meeting:
 
