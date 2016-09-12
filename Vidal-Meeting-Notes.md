@@ -12,7 +12,7 @@ App, incremental.
 Will be a webapp, probably. See http://hotframeworks.com/ for a list of frameworks.
 Will use mathjax.
 
-We have used https://cloud.google.com/appengine/
+We have used https://cloud.google.com/appengine/ meteor.js Laravel ASP.MVC.
 
 For next meeting:
 
