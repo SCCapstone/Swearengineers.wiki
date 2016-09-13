@@ -2,7 +2,7 @@ Name: Dane Joe
 Age: 30
 Income: $35,000
 Education: B.S. Education
-Title: Mr. Joe
+Title: N/A
 
 ![](http://uconn-today.universityofconn.netdna-cdn.com/wp-content/uploads/2014/05/MaleMathTeacher.jpg)
 
