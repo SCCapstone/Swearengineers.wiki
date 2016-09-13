@@ -1,3 +1,8 @@
+# September 13th
+Called Clara via Skype, discussed questions on our end/her end. 
+Discussed ownership - did not come to conclusion
+- Details of app (logistics)
+
 # September 6th
 Reviewed/sent the email for the client. Brainstormed ideas for project description. 
 
