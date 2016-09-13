@@ -1,3 +1,11 @@
+### Sep. 13
+
+James and Nathaniel meet. Austin did not attend.
+
+https://letsencrypt.org
+
+
+
 ### Sep. 12
 
 Math quizes, for Valtorta. 
@@ -5,7 +13,6 @@ Math quizes, for Valtorta.
 Contacted client via email, will video chat. 
 
 - Target platform?
-
 
 App, incremental. 
 
