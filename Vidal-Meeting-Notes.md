@@ -1,4 +1,5 @@
 ### Sep. 13
+Austin (john), James, Nathaniel.
 
 James and Nathaniel meet. Austin did not attend.
 
