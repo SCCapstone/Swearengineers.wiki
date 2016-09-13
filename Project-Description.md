@@ -1,0 +1,1 @@
+The goal of the project is to develop a web application geared towards bettering students in Mathematics. 
