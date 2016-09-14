@@ -1,0 +1,38 @@
+# Goal
+### _To create an educational web app for kindergarten through 12th grade students that allows their teachers to assign them math problems._
+
+&nbsp;
+
+* Each problem in the app's database will be tagged with both **keywords** and a difficulty level (**Low**, **Medium**, **High**).
+  * The instructor interface needs the ability to specify a number of problems a student should need to complete at each difficulty level in order to advance to the next level.
+    * If an instructor decides that each student will answer, for example, 6 problems at the **Low** difficulty level
+    * The web app will only allow a student to advance to the **Medium** difficulty level after correctly answering 6  **Low** level problems. 
+
+* Instructors need a summary to view each students
+  * Results with Difficulty levels
+  * A link to the actual problems
+
+_The client will provide the problems, tagged with the standard, difficulty level, and keyword(s)._
+
+&nbsp;
+
+****
+
+&nbsp;
+
+# Platforms
+* Windows
+* Mac
+* Tablets
+
+&nbsp;
+
+****
+
+&nbsp;
+
+# Contact Info
+## Tango Software, LLC
+### Clara Valtorta, Owner
+#### cgvaltorta@gmail.com
+#### [Company Website](https://www.facebook.com/tangosoftware)
