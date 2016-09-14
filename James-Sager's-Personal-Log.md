@@ -3,6 +3,19 @@
 &nbsp;
 
 ------
+## 13 September
+* Group Meeting
+  * Skype meeting with client
+    * Client presented a [project vision](https://onedrive.live.com/view.aspx?resid=957F414536BFEDE5!67864&app=OneNote&authkey=!APIXSqK4m7JT8y0)
+    * Web app interface was decided upon
+  * Worked with Nate on the [Project Description](https://github.com/SCCapstone/Swearengineers/wiki/Project-Description) wiki page
+
+
+&nbsp;
+
+&nbsp;
+
+------
 ##11 Sept
 ### Emailed client to address several concerns
 * __Security and Security Cost__
