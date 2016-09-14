@@ -9,3 +9,5 @@ Story: Terry graduated from the University of South Carolina with a degree in Co
 
 Goal: Terry wants the 'Math Quizzes' application to help students learn more effectively. Keeping the application up and running will help accomplish this.       
  
+
+![](https://upload.wikimedia.org/wikipedia/commons/e/eb/Professional_System_Administrator.jpg)
