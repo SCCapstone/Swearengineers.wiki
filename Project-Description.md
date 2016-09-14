@@ -1,6 +1,11 @@
-1. Add a one-paragraph page to your wiki called "Project Description" which describes what your project will be. Focus on the goals of the project: what the app will achieve (not so much on what it will look like). This is meant to be your general vision statement. Also specify the platform you are targeting.
+The app is an educational program specifically for K through 12 instructors and students that allows instructors to assign math problems. For example, the teacher can decide that each student will answer 6 problems aligned to an educational standard and that all the students will start with a problem with a Low difficulty level. The program selects successive problems based on a student’s answer (correct or incorrect) on the previous problem. If an individual student correctly answers the first Low level problem, they are given a Medium level problem. If an individual student incorrectly answers the first Low level problem, they are given another Low level problem. Each problem in the item bank of the app, from which test questions are selected, will be tagged with a standard, difficulty level (Low, Medium, High), and keyword(s).
 
-2. After the paragraph add your Primary Contact's name, title and company, email address, and any other relevant information, as well as any secondary contact persons.
+Instructors should be able to view student’s results and the difficulty level of the problems answered, and, if desired, the actual problem.
+
+The client will provide the problems, tagged with the standard, difficulty level, and keyword(s).
 
 
-The goal of the project is to develop a web application geared towards bettering students in Mathematics. 
+
+Clara Valtorta
+Tango Software
+cgvaltorta@gmail.com
