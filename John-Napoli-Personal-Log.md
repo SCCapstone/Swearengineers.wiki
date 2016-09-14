@@ -1,4 +1,7 @@
-
+##Sep 13th
+- Skype chat with Clara.
+- Asked questions about what she had in mind for this app.
+- Wrote Student Persona for milestone 4.
 
 ##Sep 4th
 - Attempt of being proactive in group meeting time email.
