@@ -10,7 +10,8 @@
     * If an instructor decides that each student will answer, for example, 6 problems at the **Low** difficulty level
     * The web app will only allow a student to advance to the **Medium** difficulty level after correctly answering 6  **Low** level problems. 
 
-* Instructors need a summary to students:
+* Instructors need a summary to view all students:
+  * Results 
   * Results at each Difficulty level
   * Include a link to the actual problems
 
