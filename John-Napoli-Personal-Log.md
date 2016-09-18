@@ -1,3 +1,6 @@
+##Sep 20th
+- Edited persona after reading comments we received.
+
 ##Sep 13th
 - Skype chat with Clara.
 - Asked questions about what she had in mind for this app.
