@@ -1,5 +1,7 @@
 ##Sep 20th
 - Edited persona after reading comments we received.
+- Brainstormed ideas for rough sketches.
+- Draw rough sketches.
 
 ##Sep 13th
 - Skype chat with Clara.
