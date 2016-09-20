@@ -1,6 +1,6 @@
 Name: Bobby Joe AKA Lil Joe   
 Age: 12   
-Income: Selling mixtape at lunch (enough to afford ice cream on Fridays)   
+Income: Selling mixtapes at lunch (enough to afford ice cream on Fridays)   
 Education: Elementary School  
 Title: Student   
 Details: Utilize the website for homework, quizzes, and tests assigned by his teacher.  
