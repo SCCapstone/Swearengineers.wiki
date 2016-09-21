@@ -1,3 +1,8 @@
+##September 20
+* Brainstormed ideas of rough sketches
+* Developed some rough sketch designs
+
+
 ##September 13
 * Helped develop the the Project Description
 * Skyped with Clara Valtorta and discussed what she wanted to have done on the project
