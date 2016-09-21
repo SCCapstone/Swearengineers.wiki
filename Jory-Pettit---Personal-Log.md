@@ -1,3 +1,6 @@
+# September 20th
+Drew up rough designs in our meeting. We drew a total of 11 sketches, I drew student and instructor account home/content page(s). Reviewed all sketches for submission.
+
 # September 13th
 Called Clara via Skype, discussed questions on our end/her end. 
 Discussed ownership - did not come to conclusion
