@@ -6,7 +6,7 @@
 ## 21 September
 ### Group Meeting
 * Drew a Batch Upload Screen on scratch paper
-* Drew a picture of a man, but then Austin Drew a penis coming out of the centre of his head.
+* Drew a picture of a man, but then Austin drew a penis coming out of the centre of his head.
  * Nate helped by extending the head penis to the closed mouth.
  * Finally, I opened the man's mouth to finish the work of art.
   * The work is on display at the Columbia Museum of Art.
