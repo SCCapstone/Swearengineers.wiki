@@ -5,7 +5,7 @@
 ------
 ## 21 September
 ### Group Meeting
-* Drew a Batch Upload Screen on scratch paper
+* Drew a Batch Upload Screen on scratch paper provided by Matthew.
 
 &nbsp;
 
