@@ -2,6 +2,7 @@
 - Edited persona after reading comments we received.
 - Brainstormed ideas for rough sketches.
 - Draw rough sketches.
+- Scanned and uploaded all sketches.
 
 ##Sep 13th
 - Skype chat with Clara.
