@@ -5,7 +5,7 @@
 ------
 ## 21 September
 ### Group Meeting
-* Drew a Batch Upload Screen on scratch paper provided by Matthew.
+* Drew a [Batch Upload Screen](https://github.com/SCCapstone/Swearengineers/wiki/Milestone-5:-Rough-Designs#6) on scratch paper provided by Matthew.
 
 &nbsp;
 
