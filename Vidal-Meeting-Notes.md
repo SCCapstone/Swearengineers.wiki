@@ -1,3 +1,19 @@
+### Sep. 26
+
+Matthew and Jory
+
+Client gave them page with design features. 
+
+Rough designs look good. 
+
+Will be using google app engine, but have not decided on language.
+
+For next meeting:
+
+- Do some research: javascript library that lets users enter math equations, without knowing latex.
+- M6: detailed design. First do research above.
+- Pick language
+
 ### Sep. 13
 Austin (john), James, Nathaniel.
 
