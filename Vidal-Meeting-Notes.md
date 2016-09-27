@@ -1,3 +1,9 @@
+### Sep. 27
+
+Nate and John
+
+Must start learning app engine. Today.
+
 ### Sep. 26
 
 Matthew and Jory
