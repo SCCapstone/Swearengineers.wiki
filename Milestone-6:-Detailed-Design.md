@@ -20,5 +20,5 @@ Pictures go here
 
 
 
-![student assignment screen](https://cloud.githubusercontent.com/assets/16314089/18895775/3f417134-84ea-11e6-952c-3a655512f3af.png)
 ![student home screen](https://cloud.githubusercontent.com/assets/16314089/18895776/415b4788-84ea-11e6-8089-180bec66b191.png)
+![student assignment](https://cloud.githubusercontent.com/assets/16314089/18895830/af54769c-84ea-11e6-9898-5ad6b27647cc.png)
