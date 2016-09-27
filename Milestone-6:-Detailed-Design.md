@@ -17,3 +17,8 @@ Pictures go here
 <img width="770" alt="screen shot 2016-09-27 at 7 35 10 pm" src="https://cloud.githubusercontent.com/assets/21226008/18895733/db518826-84e9-11e6-9abc-f08d89ad220d.png">
 
 <img width="769" alt="screen shot 2016-09-27 at 7 35 53 pm" src="https://cloud.githubusercontent.com/assets/21226008/18895742/ea745c48-84e9-11e6-8e09-a00172739d64.png">
+
+
+
+![student assignment screen](https://cloud.githubusercontent.com/assets/16314089/18895775/3f417134-84ea-11e6-952c-3a655512f3af.png)
+![student home screen](https://cloud.githubusercontent.com/assets/16314089/18895776/415b4788-84ea-11e6-8089-180bec66b191.png)
