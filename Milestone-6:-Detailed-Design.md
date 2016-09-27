@@ -1,6 +1,6 @@
 Pictures go here
 
-![newuserscreen](https://cloud.githubusercontent.com/assets/17347803/18895698/9913ad90-84e9-11e6-94d4-db32d7f8132e.png)
+![assignment page correct](https://cloud.githubusercontent.com/assets/21225994/18895764/25a478b6-84ea-11e6-9693-ac36d7d810b6.png)
 
 
 ![search page correct](https://cloud.githubusercontent.com/assets/21225994/18895751/0a55da0a-84ea-11e6-950e-2ffef92ac4ab.png)
