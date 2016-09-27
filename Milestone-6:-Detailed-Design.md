@@ -5,3 +5,11 @@ Pictures go here
 
 
 ![assignment page](https://cloud.githubusercontent.com/assets/21225994/18895154/5aac0df8-84e5-11e6-92ed-48ab20061e88.png)
+
+<img width="775" alt="screen shot 2016-09-27 at 7 32 44 pm" src="https://cloud.githubusercontent.com/assets/21226008/18895714/bcc006c6-84e9-11e6-858b-6abebd8507e3.png">
+
+<img width="770" alt="screen shot 2016-09-27 at 7 33 09 pm" src="https://cloud.githubusercontent.com/assets/21226008/18895727/d3dee70a-84e9-11e6-8160-0c229dfc2313.png">
+
+<img width="770" alt="screen shot 2016-09-27 at 7 35 10 pm" src="https://cloud.githubusercontent.com/assets/21226008/18895733/db518826-84e9-11e6-9abc-f08d89ad220d.png">
+
+<img width="769" alt="screen shot 2016-09-27 at 7 35 53 pm" src="https://cloud.githubusercontent.com/assets/21226008/18895742/ea745c48-84e9-11e6-8e09-a00172739d64.png">
