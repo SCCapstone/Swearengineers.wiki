@@ -1,3 +1,7 @@
+##Sep 27th
+- Used JUSTINMIND to create final design screenshots 
+- Decided on python as our code 
+
 ##Sep 20th
 - Edited persona after reading comments we received.
 - Brainstormed ideas for rough sketches.
