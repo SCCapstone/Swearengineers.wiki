@@ -1,3 +1,14 @@
+##September 28
+* Started researching the python language
+* Built some simple applications for practice such as the "Hello, World" application
+
+##September 27
+* Continued working on and finishing the detailed designs for our group
+* Decided on using python as our programming language for the project
+
+##September 25
+* Started on our detailed designs using JustInMind
+
 ##September 20
 * Brainstormed ideas of rough sketches
 * Developed some rough sketch designs
