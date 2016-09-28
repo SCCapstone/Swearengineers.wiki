@@ -1,5 +1,5 @@
 ##Sep 27th
-- Used JUSTINMIND to create final design screenshots 
+- Used JUSTINMIND to create detailed design screenshots 
 - Decided on python as our code 
 
 ##Sep 20th
