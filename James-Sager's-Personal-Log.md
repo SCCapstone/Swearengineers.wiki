@@ -3,6 +3,17 @@
 &nbsp;
 
 ------
+## 27 September
+### Group Meeting
+* Created a [Batch Upload Screen](https://cloud.githubusercontent.com/assets/21075174/18895843/c70dda80-84ea-11e6-8164-3e2d0063f38e.png) using a design program.
+* The group decided on using Python to access the web app database.
+* The group decided on the Google Framework.
+
+&nbsp;
+
+&nbsp;
+
+------
 ## 21 September
 ### Group Meeting
 * Drew a [Batch Upload Screen](https://github.com/SCCapstone/Swearengineers/wiki/Milestone-5:-Rough-Designs#6) on scratch paper provided by Matthew.
