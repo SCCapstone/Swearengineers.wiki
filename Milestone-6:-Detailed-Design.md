@@ -37,25 +37,25 @@ ____
 
 ## D.) Student Screens <a name="d"/>
 
-### D.1.) Student Home Screen <a name="d1"/>
+### 1.) Student Home Screen <a name="d1"/>
 ![student home screen](https://cloud.githubusercontent.com/assets/16314089/18895776/415b4788-84ea-11e6-8089-180bec66b191.png)
 
-### D.2.) Student Assignment Screen <a name="d2"/>
+### 2.) Student Assignment Screen <a name="d2"/>
 ![student assignment](https://cloud.githubusercontent.com/assets/16314089/18895830/af54769c-84ea-11e6-9898-5ad6b27647cc.png)
 
-### D.3.) Student Assignment In Progress <a name="d3"/>
+### 3.) Student Assignment In Progress <a name="d3"/>
 ![assignment page](https://cloud.githubusercontent.com/assets/21225994/18895154/5aac0df8-84e5-11e6-92ed-48ab20061e88.png)
 
 ____
 
 ## E.) Instructor Screens <a name="e"/>
-### E.1.) Instructor Home Screen <a name="e1"/>
+### 1.) Instructor Home Screen <a name="e1"/>
 <img width="770" alt="screen shot 2016-09-27 at 7 33 09 pm" src="https://cloud.githubusercontent.com/assets/21226008/18895727/d3dee70a-84e9-11e6-8160-0c229dfc2313.png">
 
-### E.2.) Instructor Assignments Screen <a name="e2"/>
+### 2.) Instructor Assignments Screen <a name="e2"/>
 <img width="769" alt="screen shot 2016-09-27 at 7 35 53 pm" src="https://cloud.githubusercontent.com/assets/21226008/18895742/ea745c48-84e9-11e6-8e09-a00172739d64.png">
 
-### E.3.) Instructor Upload Screen <a name="e3"/>
+### 3.) Instructor Upload Screen <a name="e3"/>
 <img width="770" alt="screen shot 2016-09-27 at 7 35 10 pm" src="https://cloud.githubusercontent.com/assets/21226008/18895733/db518826-84e9-11e6-9abc-f08d89ad220d.png">
 
 
@@ -65,10 +65,10 @@ ____
 
 ## F.) Administrator Screens <a name="f"/>
 
-### F.1.) Admin User Search <a name="f1"/>
+### 1.) Admin User Search <a name="f1"/>
 ![search page correct](https://cloud.githubusercontent.com/assets/21225994/18895751/0a55da0a-84ea-11e6-950e-2ffef92ac4ab.png)
 
-### F.2.) Admin Search Results / Controls <a name="f2"/>
+### 2.) Admin Search Results / Controls <a name="f2"/>
 ![mathquizzes](https://cloud.githubusercontent.com/assets/21075174/18895843/c70dda80-84ea-11e6-8164-3e2d0063f38e.png)
 
 
