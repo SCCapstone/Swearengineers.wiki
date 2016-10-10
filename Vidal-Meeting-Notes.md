@@ -1,3 +1,13 @@
+### Oct. 10
+
+Will be using Python on app engine.
+
+For next meeting:
+
+- Look into library for creating mathematical expression parse trees (parse math expressions) [mathjs](http://mathjs.org/docs/expressions/parsing.html)
+- Everyone must have built a web app that stores/retrieves info to datastore
+- Requirements milestone
+
 ### Sep. 27
 
 Nate and John
