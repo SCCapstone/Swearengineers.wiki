@@ -3,6 +3,25 @@
 &nbsp;
 
 ------
+## 10 October
+### Resolved Issues with Milestone 6
+
+&nbsp;
+
+&nbsp;
+
+------
+## 4 October
+### Draft of Milestone 7
+* [View current version](https://github.com/SCCapstone/Swearengineers/wiki/M7:-Requirements)
+* Almost **DIED** in a hurricane attempting to get to group meeting after not sleeping for two days.
+### Emailed client just to keep contact.
+
+&nbsp;
+
+&nbsp;
+
+------
 ## 27 September
 ### Group Meeting
 * Created a [Batch Upload Screen](https://cloud.githubusercontent.com/assets/21075174/18895843/c70dda80-84ea-11e6-8164-3e2d0063f38e.png) using a design program.
