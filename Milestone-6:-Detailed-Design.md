@@ -35,7 +35,7 @@ ____
 
 ____
 
-## D.) Student Pages <a name="d"/>
+## D.) Student Screens <a name="d"/>
 
 ### D.1.) Student Home Screen <a name="d1"/>
 ![student home screen](https://cloud.githubusercontent.com/assets/16314089/18895776/415b4788-84ea-11e6-8089-180bec66b191.png)
@@ -48,7 +48,7 @@ ____
 
 ____
 
-## E.) Instructor Pages <a name="e"/>
+## E.) Instructor Screens <a name="e"/>
 ### E.1.) Instructor Home Screen <a name="e1"/>
 <img width="770" alt="screen shot 2016-09-27 at 7 33 09 pm" src="https://cloud.githubusercontent.com/assets/21226008/18895727/d3dee70a-84e9-11e6-8160-0c229dfc2313.png">
 
@@ -63,7 +63,7 @@ ____
 ____
 
 
-## F.) Administrator Pages <a name="f"/>
+## F.) Administrator Screens <a name="f"/>
 
 ### F.1.) Admin User Search <a name="f1"/>
 ![search page correct](https://cloud.githubusercontent.com/assets/21225994/18895751/0a55da0a-84ea-11e6-950e-2ffef92ac4ab.png)
