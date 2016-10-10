@@ -1,3 +1,6 @@
+# October 4th 
+Wrote my own version of the requirements sheet. Reviewed the requirements sheet that James wrote. Combined the two and uploaded to GitHub. 
+
 # September 20th
 Drew up rough designs in our meeting. We drew a total of 11 sketches, I drew student and instructor account home/content page(s). Reviewed all sketches for submission.
 
