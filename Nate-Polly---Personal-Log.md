@@ -1,3 +1,11 @@
+##October 8
+* Continued researching the python language
+* Researching and practicing with the google frameworks
+
+##October 4
+* Created the requirements page to our project
+* Discussed next steps of project with group
+
 ##September 28
 * Started researching the python language
 * Built some simple applications for practice such as the "Hello, World" application
