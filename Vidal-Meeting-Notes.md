@@ -1,6 +1,12 @@
+### Oct. 11
+
+Look into bootstrap, or similar.
+
 ### Oct. 10
 
 Will be using Python on app engine.
+
+Detailed design looks good. 
 
 For next meeting:
 
