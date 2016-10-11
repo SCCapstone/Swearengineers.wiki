@@ -1,3 +1,10 @@
+##Oct 11th
+-Google App Engine Hello World (python)
+-Prototype requirements sheet
+
+##Oct 4th
+- nada
+
 ##Sep 27th
 - Used JUSTINMIND to create detailed design screenshots 
 - Decided on python as our code 
