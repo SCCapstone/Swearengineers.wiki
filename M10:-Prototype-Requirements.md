@@ -1,6 +1,5 @@
-Prototype Requirements:
+Milestone 10: Prototype Requirements:
 
-Milestone 7: Requirements Document
 SwearEngineers
 *** Final Draft must include Detailed Design png files ***
 
@@ -42,7 +41,7 @@ SwearEngineers
        * View grades and instructor feedback from previous assignments
        ~~* Include a link to email the instructor~~
        * Complete/Start assignments
-       * Enroll in a course
+       ~~* Enroll in a course~~
 
 6.  Admin account has the ability to perform the following functions on accounts and data:
        * All functionality of instructor/student included
