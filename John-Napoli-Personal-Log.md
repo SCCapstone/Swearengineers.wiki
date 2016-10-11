@@ -1,6 +1,6 @@
 ##Oct 11th
--Google App Engine Hello World (python)
--Prototype requirements sheet
+- Google App Engine Hello World (python)
+- Prototype requirements sheet
 
 ##Oct 4th
 - nada
