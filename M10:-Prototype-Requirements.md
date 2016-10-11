@@ -38,9 +38,9 @@ SwearEngineers
 
 5.  Student Account screens should have the ability to:
        * View previous, current, and assigned work
-       * View grades and instructor feedback from previous assignments
+       * View grades and instructor feedback from previous assignments       
        ~~* Include a link to email the instructor~~
-       * Complete/Start assignments
+       * Complete/Start assignments      
        ~~* Enroll in a course~~    
 
 6.  Admin account has the ability to perform the following functions on accounts and data:
