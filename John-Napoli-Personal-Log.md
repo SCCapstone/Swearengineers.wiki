@@ -3,7 +3,7 @@
 - Prototype requirements sheet
 
 ##Oct 4th
-- nada
+- M7 Requirment page
 
 ##Sep 27th
 - Used JUSTINMIND to create detailed design screenshots 
