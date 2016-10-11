@@ -8,10 +8,10 @@ SwearEngineers
 1.  Database Initialized
        * A minimum of 5 test users have been created for testing and can log on
            1. Admin
-           ~~2. Instructor A~~
-           ~~3. Student Associated only with Instructor A~~
-           ~~4. Instructor B~~
-           ~~5. Student Associated only with Instructor B~~
+           ~~2. Instructor A~~    
+           ~~3. Student Associated only with Instructor A~~    
+           ~~4. Instructor B~~    
+           ~~5. Student Associated only with Instructor B~~    
 
 2.  A login screen to be created has the following features:
        * Password characters that are never visible
