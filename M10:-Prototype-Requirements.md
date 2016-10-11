@@ -16,10 +16,10 @@ SwearEngineers
 2.  A login screen to be created has the following features:
        * Password characters that are never visible
        * Python functions should be implemented to scrub any data that will become a query on database    
-      ~~ * A maximum amount of login attempts over a time-frame ~~      
-      ~~ * Ability to create account ~~    
-      ~~ * An email link to the administrator or appropriate tech response~~     
-      ~~ * Recover information~~    
+      ~~* A maximum amount of login attempts over a time-frame~~      
+      ~~* Ability to create account~~    
+      ~~* An email link to the administrator or appropriate tech response~~     
+      ~~* Recover information~~    
 
 3.  The data entered by a given Instructor Account can only be viewed by:
        * Admin
