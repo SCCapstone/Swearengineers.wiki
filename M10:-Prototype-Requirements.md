@@ -29,7 +29,7 @@ SwearEngineers
        * Assign Work
 	* Upload Assignments 
 	 * Tagging
-       * View Progress
+       * View Progress     
        ~~* Modify associations (when the student joins/leaves the class)~~     
 	* Modify (specific) student information
        * Grade and leave feedback on student work
