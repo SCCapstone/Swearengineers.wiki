@@ -10,6 +10,7 @@ Wrote my own version of the requirements sheet. Reviewed the requirements sheet 
 # September 27th
 Created detailed design pages using JustInMind (I created Instructor Upload, Assignments, home, and the initial Log-in screen). 
 Decided on what language to use (Python)
+Created HelloWorld.app on App Engine
 
 # September 20th
 Drew up rough designs in our meeting. We drew a total of 11 sketches, I drew student and instructor account home/content page(s). Reviewed all sketches for submission.
