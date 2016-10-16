@@ -1,3 +1,9 @@
+# October 16th
+Working with Google App Engine to create non-project demo and understand how operations work. 
+
+# October 11th
+Reviewed/created prototype requirements based on first requirements page. 
+
 # October 4th 
 Wrote my own version of the requirements sheet. Reviewed the requirements sheet that James wrote. Combined the two and uploaded to GitHub. 
 
