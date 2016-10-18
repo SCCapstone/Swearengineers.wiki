@@ -1,0 +1,1 @@
+[View on Google Docs](https://drive.google.com/file/d/0B6a3seduz_OYdjd0S0tnMTBWUEU/view?usp=sharing)
