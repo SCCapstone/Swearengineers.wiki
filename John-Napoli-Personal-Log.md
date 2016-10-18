@@ -1,3 +1,6 @@
+##Oct 15th
+- Google App Engine Guestbook App tutorial
+
 ##Oct 11th
 - Google App Engine Hello World (python)
 - Prototype requirements sheet
