@@ -1,6 +1,13 @@
+##October 13
+* Research and practice with google app frameworks on website
+
+##October 11
+* Helped discuss the prototype requirements page
+* Continued research python language
+
 ##October 8
 * Continued researching the python language
-* Researching and practicing with the google frameworks
+* Researching and practicing with the google app frameworks
 
 ##October 4
 * Created the requirements page to our project
