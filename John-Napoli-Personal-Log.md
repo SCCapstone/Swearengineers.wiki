@@ -1,4 +1,5 @@
-##Oct 15th
+##Oct 18th
+- UML document 
 - Google App Engine Guestbook App tutorial
 
 ##Oct 11th
