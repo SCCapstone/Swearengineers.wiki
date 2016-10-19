@@ -13,6 +13,7 @@ ____
   * [Home](#e1)
   * [Assignments](#e2)
   * [Upload](#e3)
+  * [New / Edit Assignment](#e4)
 * [Administrator Screens](#f)
   * [Search](#f1)
   * [Search Results with Controls](#f2)
@@ -58,8 +59,8 @@ ____
 ### 3.) Instructor Upload Screen <a name="e3"/>
 <img width="770" alt="screen shot 2016-09-27 at 7 35 10 pm" src="https://cloud.githubusercontent.com/assets/21226008/18895733/db518826-84e9-11e6-9abc-f08d89ad220d.png">
 
-
-
+### 4.) Instructor New / Edit Assignment <a name="e4"/>
+![newAssignment](https://cloud.githubusercontent.com/assets/21075174/19531997/dc19c58c-9607-11e6-9429-dac22fa43863.png)
 ____
 
 
