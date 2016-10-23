@@ -3,11 +3,39 @@
 &nbsp;
 
 ------
+## 23 October
+### Google Cloud Platform
+* Ran demo "Hello Worlds" app
+  * plural in case aliens are watching, of course
+  * this was done from the google web interface
+    * web editor
+    * web terminal emulator
+    * step-by-step instructions from google
+* Ran google's guestbook demo web app locally and on the server
+  * Followed Google's overview of the application
+  * wondered who's going to pay for this junk
+* Tested a boostrap menu implementation with the current color palette
+
+
+&nbsp;
+
+&nbsp;
+
+------
 ## 22 October
-### Resolved Issues with Milestone 5
+### Resolved TA Issues with Milestone 5
 * Fixed issue with text labels and flipped images
 
 #### [View on google docs](https://drive.google.com/file/d/0B6a3seduz_OYLUJISzBfS05UbkU/view?usp=sharing)
+&nbsp;
+
+&nbsp;
+
+------
+## 18 October
+### Created draft of the UML / Architecture Milstone 
+####[View on Google Docs](https://drive.google.com/open?id=0B8SFSFCE10tNeDFXeFdNOHF1d28)
+
 &nbsp;
 
 &nbsp;
