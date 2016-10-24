@@ -1,3 +1,17 @@
+### Oct 24, 2016
+
+Prototype requirements look too good. Cut down some.
+
+Requirements: [#9](../issues/9) 
+- Go over Requirements document and make sure all needed features are there.
+
+Architecture looks good.
+
+For next meeting:
+
+- source control milestone
+- demo
+
 ### Oct. 11
 
 Look into bootstrap, or similar.
