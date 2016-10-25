@@ -1,6 +1,6 @@
 ### Oct 25, 2016
 
-Review.
+Review. I recommend you use pycharm.
 
 ### Oct 24, 2016
 
