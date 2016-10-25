@@ -25,6 +25,7 @@ SwearEngineers
 
 4.  Instructor accounts have the following access over associated students:
        * Assign Work
+       * Create Assignments assembled from problems to assign 
 	* Upload Assignments 
 	 * Tagging - Instructors will be able to 'tag' uploaded problems with labels such as Quiz1 or Homework3 
                      that allows them to be grouped together more easily.
