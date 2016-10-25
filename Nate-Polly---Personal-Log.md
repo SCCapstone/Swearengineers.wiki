@@ -1,3 +1,12 @@
+##October 24
+* Spoke about making the prototype requirements smaller and easier to have built
+
+##October 20
+* Continued practicing with Python programs
+
+##October 18
+* Ran through the google tutorials
+
 ##October 13
 * Research and practice with google app frameworks on website
 
