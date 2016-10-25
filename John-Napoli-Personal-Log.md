@@ -1,3 +1,6 @@
+##Oct 25th
+- Pull and push form github
+
 ##Oct 18th
 - UML document 
 
