@@ -1,3 +1,9 @@
+Week of October 24th:
+Updated Prototype Requirements sheet to fit changes asked for by professor Vidal.
+
+Week of October 17th: 
+Watched lecture on creating of UML Diagrams, used new knowledge to work with Jory to create an architecture sheet for Milestone 8.
+
 Week of October 10th: 
 Used requirements sheet as a basis to create the prototype requirements sheet, worked with the group in order to settle on a final list. Looked over several tutorials on programming in python as well as the google app engine.
 
