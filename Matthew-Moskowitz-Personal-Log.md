@@ -1,5 +1,5 @@
 Week of October 24th:
-Updated Prototype Requirements sheet to fit changes asked for by professor Vidal.
+Updated Prototype Requirements sheet to fit changes asked for by professor Vidal. Updated architecture to have an assignment entity.
 
 Week of October 17th: 
 Watched lecture on creating of UML Diagrams, used new knowledge to work with Jory to create an architecture sheet for Milestone 8.
