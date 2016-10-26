@@ -1,3 +1,6 @@
+# October 25th 
+Worked with the github app. Pushed guestbook app to github for Source Control testing. Each member of the group pulled, edited, and pushed an update to the repo. 
+
 # October 16th
 Working with Google App Engine to create non-project demo and understand how operations work. 
 
