@@ -2,7 +2,7 @@
 ----
 
 ## 1.  Database 
-* Implement a google **[datastore](https://en.wikipedia.org/wiki/Data_store)**
+* **[Google Datastore](https://en.wikipedia.org/wiki/Data_store)**
  * **[View detailed architecture](https://drive.google.com/file/d/0B8-jfl0WyRlLZGo2Z1ZMbk5BUTg/view)**
 
 * A minimum of 5 test users have been created for testing
@@ -14,7 +14,9 @@
 
 ----
 
-## 2.  Login Screen
+## 2.  Permissions / Authentication
+
+### Login Screen
 *  **[View the login screen](https://github.com/SCCapstone/Swearengineers/wiki/M06:-Detailed-Design#c)**
 * Characteristics
  * Password characters that are never visible
@@ -23,10 +25,7 @@
  * Ability to create account
  * An email link to the administrator or appropriate tech response
 
-----
-
-## 3.  Permissions / Authentication
-
+### Other Permissions / Authentication
 * Problems assigned through a given Instructor Account can only be viewed by:
  * Admin
  * Associated Student
