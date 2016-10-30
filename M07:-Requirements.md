@@ -15,7 +15,7 @@
 ----
 
 
-## 3.  Permissions / Authentication
+## 2.  Permissions / Authentication
 
 * **Login Screen**
  *  **[View the login screen](https://github.com/SCCapstone/Swearengineers/wiki/M06:-Detailed-Design#c)**
@@ -43,7 +43,7 @@
 ----
 
 
-## 2.  Primary Feature:  Math Interfaces 
+## 3.  Primary Feature:  Math Interfaces 
 * Exists on the Instructor and Student Accounts for input  
 _Click one below to view_
  * **[Instructor Math Interface](https://github.com/SCCapstone/Swearengineers/wiki/M06:-Detailed-Design#e4)**
@@ -72,20 +72,19 @@ _Click one below to view_
        
 
 * **Student**
- * Account screens should have the ability to:
-  * View previous, current, and assigned work
-  * View grades and instructor feedback from previous assignments
-    * Include a link to email the instructor
-    * Start/Complete Assignments
-    * Enrol in a course
+ * View previous, current, and assigned work
+ * View grades and instructor feedback from previous assignments
+    * _Include a link to email the instructor_
+  * Start and Complete Assignments
+  * Enrol in a course
 
 
 * **Admin**
-* has the ability to perform the following functions on accounts and data:
-  * All functionality of instructor/student included
+* Account with the abilities to perform the following functions on accounts and data:
   * Create
   * Manipulate (Associate)
   * Remove
+* Also, all functionality of instructor and student account types
 
 ----
 
