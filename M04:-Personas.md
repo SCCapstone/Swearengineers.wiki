@@ -1,3 +1,5 @@
+#### Note: Project Description moved to our [wiki home page](https://github.com/SCCapstone/Swearengineers/wiki).
+
 ### Page Links
 * [Admin](#a)
 * [Instructor](#b)
