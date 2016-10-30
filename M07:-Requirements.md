@@ -1,9 +1,6 @@
-Milestone 7: Requirements Document
-SwearEngineers
-*** Final Draft must include Detailed Design png files ***
+# Milestone 7: Requirements Document
 
-
-1.  Database Initialized
+## 1.  Database
        * Implement a google datastore
        * Architecture detailed [here](https://drive.google.com/file/d/0B8-jfl0WyRlLZGo2Z1ZMbk5BUTg/view) 
 
@@ -14,7 +11,7 @@ SwearEngineers
            4. Instructor B
            5. Student Associated only with Instructor B
 
-2.  A login screen to be created has the following features:
+## 2.  Login Screen
        * Password characters that are never visible
        * Python functions should be implemented to scrub any data that will become a query on 	database
        * A maximum amount of login attempts over a time-frame
@@ -22,7 +19,8 @@ SwearEngineers
        * An email link to the administrator or appropriate tech response
        * Recover information 
 
-3.  The data entered by a given Instructor Account can only be viewed by:
+## 3.  Premissions
+* The data entered by a given Instructor Account can only be viewed by:
        * Admin
        * Associated Student
        * Instructor 
