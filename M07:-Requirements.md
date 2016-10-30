@@ -59,27 +59,27 @@ _Click one below to view_
 
 ## 4. Features by Account Type
 
-### Instructor
- * Have the following access over associated students:
-  * Assign Work
-  * View Progress
-  * Modify associations (when the student joins/leaves the class)
-  * Modify (specific) student information
-       * Grade and leave feedback on student work
-       * Manually modify grades/assignments/due dates/etc.
-  * Upload Assignments 
-  * Tagging
+### Instructor Features
+* Have the following access over **only** their associated students:
+ * Assign Work
+ * View Work Progress
+ * Modify associations (when the student joins/leaves the class)
+ * Modify (specific) student information
+  * Grade and leave feedback on student work
+  * Manually modify grades/assignments/due dates/etc.
+ * Upload Assignments 
+ * Tagging
        
 
-### Student
- * View previous, current, and assigned work
- * View grades and instructor feedback from previous assignments
-    * _Include a link to email the instructor_
-  * Start and Complete Assignments
-  * Enrol in a course
+### Student Features
+* View previous, current, and assigned work
+* Start and Complete Assignments
+* View grades and instructor feedback from previous assignments
+ * _Include a link to email the instructor_
+* Enrol in a course
 
 
-### Admin
+### Admin Features
 * Account with the abilities to perform the following functions on accounts and data:
   * Create
   * Manipulate (Associate)
