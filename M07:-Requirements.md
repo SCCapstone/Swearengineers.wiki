@@ -36,19 +36,22 @@
 
 ----
 
-## 4.  Math Interface 
-* Exists on the Instructor and Student Accounts for input
- * The [instructor interface](https://github.com/SCCapstone/Swearengineers/wiki/M06:-Detailed-Design#e4) will have the ability to create and edit problems
- * The [student interface](https://github.com/SCCapstone/Swearengineers/wiki/M06:-Detailed-Design#d3) will have the ability to submit an answer to these problems which will be tested for accuracy
+## 4.  Primary Feature:  Math Interfaces 
+* Exists on the Instructor and Student Accounts for input  
+_Click one below to view_
+ * **[Instructor Math Interface](https://github.com/SCCapstone/Swearengineers/wiki/M06:-Detailed-Design#e4)**
+   - will have the ability to create and edit problems
+ * **[Student Math Interface](https://github.com/SCCapstone/Swearengineers/wiki/M06:-Detailed-Design#d3)**
+   - will have the ability to submit an answer to these problems which will be tested for accuracy
 
-  * These buttons and will insert Latex into a visible textbox
-  * When the Latex in the data textbox changes, a preview is (re)generated
-  * Python functions should be implemented to scrub any data that will be inputted into the database
+* These buttons and will insert Latex into a visible textbox
+* When the Latex in the data textbox changes, a preview is (re)generated
+* Python functions should be implemented to scrub any data that will be inputted into the database
 
 ----
 
-
-5.  Instructor accounts have the following access over associated students:
+## 5. Other Features
+Instructor accounts have the following access over associated students:
        * Assign Work
 	* Upload Assignments 
 	 * Tagging
