@@ -1,9 +1,13 @@
 # Welcome to the Swearengineers wiki!
 
-[Client Request Details](https://1drv.ms/u/s!AuXtvzZFQX-VhJIY8hdKoribslPzLQ)
+## Links
+### [Client Request Details](https://1drv.ms/u/s!AuXtvzZFQX-VhJIY8hdKoribslPzLQ)
 
+### [Github Help](https://www.youtube.com/watch?v=2vrJ9UxxAGE)
 
-[Github Help](https://www.youtube.com/watch?v=2vrJ9UxxAGE)
+### [Read and Write to Cloud Storage](https://cloud.google.com/appengine/docs/java/googlecloudstorageclient/read-write-to-cloud-storage)
+
+### [Python Data storage](http://www.effbot.org/media/downloads/librarybook-data-storage.pdf)
 
 &nbsp;
 
