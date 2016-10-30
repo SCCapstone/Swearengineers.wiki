@@ -14,19 +14,6 @@
 
 ----
 
-## 2.  Primary Feature:  Math Interfaces 
-* Exists on the Instructor and Student Accounts for input  
-_Click one below to view_
- * **[Instructor Math Interface](https://github.com/SCCapstone/Swearengineers/wiki/M06:-Detailed-Design#e4)**
-   - will have the ability to create and edit problems
- * **[Student Math Interface](https://github.com/SCCapstone/Swearengineers/wiki/M06:-Detailed-Design#d3)**
-   - will have the ability to submit an answer to these problems which will be tested for accuracy
-
-* These buttons and will insert Latex into a visible textbox
-* When the Latex in the data textbox changes, a preview is (re)generated
-* Python functions should be implemented to scrub any data that will be inputted into the database
-
-----
 
 ## 3.  Permissions / Authentication
 
@@ -52,6 +39,21 @@ _Click one below to view_
  * Should include a drop-down menu to select a class
   * The instructor must accept this request
   * Instructor accounts should be added by the administrator
+
+----
+
+
+## 2.  Primary Feature:  Math Interfaces 
+* Exists on the Instructor and Student Accounts for input  
+_Click one below to view_
+ * **[Instructor Math Interface](https://github.com/SCCapstone/Swearengineers/wiki/M06:-Detailed-Design#e4)**
+   - will have the ability to create and edit problems
+ * **[Student Math Interface](https://github.com/SCCapstone/Swearengineers/wiki/M06:-Detailed-Design#d3)**
+   - will have the ability to submit an answer to these problems which will be tested for accuracy
+
+* These buttons and will insert Latex into a visible textbox
+* When the Latex in the data textbox changes, a preview is (re)generated
+* Python functions should be implemented to scrub any data that will be inputted into the database
 
 ----
 
@@ -84,6 +86,8 @@ _Click one below to view_
   * Create
   * Manipulate (Associate)
   * Remove
+
+----
 
 ## 5. Devices and Browsers
 * All screens of the application should be tested on the following following devices and browsers:
