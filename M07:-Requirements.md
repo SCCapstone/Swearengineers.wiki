@@ -4,6 +4,10 @@ SwearEngineers
 
 
 1.  Database Initialized
+       * Implement a google datastore
+       * Architecture detailed <a href="https://drive.google.com/file/d/0B8-jfl0WyRlLZGo2Z1ZMbk5BUTg/view" target="_blank" >here</a>
+
+
        * A minimum of 5 test users have been created for testing and can log on
            1. Admin
            2. Instructor A
@@ -25,6 +29,8 @@ SwearEngineers
        * Instructor 
 
 4.  A Math Interface Exists on the Instructor and Student Accounts for input
+       * The instructor interface will have the ability to create and edit problems
+           * The math interface design can be viewed [here](https://github.com/SCCapstone/Swearengineers/wiki/M06:-Detailed-Design#e4)
        * These buttons and will insert Latex into a visible textbox
        * When the Latex in the data textbox changes, a preview is (re)generated
        * Python functions should be implemented to scrub any data that will be inputted into the 	database
