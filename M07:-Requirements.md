@@ -59,7 +59,7 @@ _Click one below to view_
 
 ## 4. Features by Account Type
 
-* **Instructor**
+### Instructor
  * Have the following access over associated students:
   * Assign Work
   * View Progress
@@ -71,7 +71,7 @@ _Click one below to view_
   * Tagging
        
 
-* **Student**
+### Student
  * View previous, current, and assigned work
  * View grades and instructor feedback from previous assignments
     * _Include a link to email the instructor_
@@ -79,7 +79,7 @@ _Click one below to view_
   * Enrol in a course
 
 
-* **Admin**
+### Admin
 * Account with the abilities to perform the following functions on accounts and data:
   * Create
   * Manipulate (Associate)
