@@ -35,7 +35,7 @@
 
 &nbsp;
 
-# Platforms
+## Platforms
 * Windows
 * Mac
 * Tablets
