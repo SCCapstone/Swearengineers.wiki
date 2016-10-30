@@ -59,6 +59,30 @@ _Click one below to view_
 
 ## 4. Features by Account Type
 
+
+### Student Account Features
+
+* **[Home Screen](https://github.com/SCCapstone/Swearengineers/wiki/M06:-Detailed-Design#d1)**
+ - Central Content should be class selection
+  + Selecting a class will take the student to that class's Assignment Screen
+ - Under each class will be a summary of 3 next pending assignments 
+
+* **[Assignments Screen](https://github.com/SCCapstone/Swearengineers/wiki/M06:-Detailed-Design#d2)**
+  - Selecting a pending assignment should take the student to the problem screen and start the assignment
+  - All previous and pending assignments for a class can be viewed from this page
+   + A due date should be displayed for pending assignments
+   + Once an assignment is completed, the completed time and grade should be displayed
+   + If an instructor leaves feedback about an assignment, there will be a link for the student to click
+  - This page will also include an instructor email link with other instructor info
+
+* **[Problem Screen](https://github.com/SCCapstone/Swearengineers/wiki/M06:-Detailed-Design#d3)**
+ - The features of this screen are also included in the [primary features](#a) section.
+ - Students enter this screen from the assignment screen
+ - The screen will include a next button to advance to the next problem
+ - A problem number will be displayed in the format:  1 of 10
+
+
+
 ### Instructor Features
 * Have the following access over **only** their associated students:
  * Assign Work
@@ -71,12 +95,6 @@ _Click one below to view_
  * Tagging
        
 
-### Student Features
-* View previous, current, and assigned work
-* Start and Complete Assignments
-* View grades and instructor feedback from previous assignments
- * _Include a link to email the instructor_
-* Enrol in a course
 
 
 ### Admin Features
