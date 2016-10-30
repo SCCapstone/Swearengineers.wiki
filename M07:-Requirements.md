@@ -62,7 +62,7 @@ _Click one below to view_
 
 ### Student Account Features
 
-* **[Home Screen](https://github.com/SCCapstone/Swearengineers/wiki/M06:-Detailed-Design#d1)**
+#### [Home Screen](https://github.com/SCCapstone/Swearengineers/wiki/M06:-Detailed-Design#d1)**
  - Central Content should be class selection
   + Selecting a class will take the student to that class's Assignment Screen
  - Under each class will be a summary of 3 next pending assignments 
