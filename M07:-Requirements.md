@@ -5,8 +5,7 @@ SwearEngineers
 
 1.  Database Initialized
        * Implement a google datastore
-       * Architecture detailed <a href="https://drive.google.com/file/d/0B8-jfl0WyRlLZGo2Z1ZMbk5BUTg/view" target="_blank" >here</a>
-
+       * Architecture detailed [here](https://drive.google.com/file/d/0B8-jfl0WyRlLZGo2Z1ZMbk5BUTg/view) 
 
        * A minimum of 5 test users have been created for testing and can log on
            1. Admin
