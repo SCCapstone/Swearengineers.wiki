@@ -74,7 +74,7 @@
 
 
 ----
-->[^ back to top](#toc)<-
+<center>[^ back to top](#toc)</center>
 
 
 ## 3. Student Account Features<a name="b"/>
