@@ -28,7 +28,7 @@
 ## Google Data Store
 * **[General Google Data Store Info](https://en.wikipedia.org/wiki/Data_store)** <a name="a1"/>
 * **[Our Detailed Design](https://drive.google.com/file/d/0B8-jfl0WyRlLZGo2Z1ZMbk5BUTg/view)**
-* **[Test Account Requirements]((#e4)**
+* **[Test Account Requirements](#e4)**
 
 ## Login and New User Screens<a name="a2"/>
 
