@@ -93,7 +93,7 @@ _Click one below to view_
 #### [Instructor Home Screen](https://github.com/SCCapstone/Swearengineers/wiki/M06:-Detailed-Design#e1)
 * For each class the following options should be listed:
  - Assignments
-  + Forwards to the Assignments page
+  - Forwards to the Assignments page
  - Student Progress
   + **A page will be added to View / Modify Grades for all students**
  - Requests for new enrolment to the class
@@ -103,7 +103,7 @@ _Click one below to view_
   - Clicking an Assignment Title should forward to the edit problems screen
   - Clicking on the due date should allow the instructor to change the due date
   
-#### [Instructor New / Edit Problem](https://github.com/SCCapstone/Swearengineers/wiki/M06:-Detailed-Design#e3)
+#### [Instructor New / Edit Problem](https://github.com/SCCapstone/Swearengineers/wiki/M06:-Detailed-Design#e4)
 
 * Have the following access over **only** their associated students:
  * Assign Work
