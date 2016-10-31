@@ -1,6 +1,6 @@
 ## Table of Contents
 
-* [Data Store](#a)
+* **[Data Store](#a)**
 * [Authentication Screens](#b)
   - [Login Screen](#b1)
   - [New User Screen](#b2)
@@ -20,6 +20,7 @@
   - [Aspect Ratios](#g3)
   - [Test Accounts](#g4)
 
+&nbsp;
 
 ----
 
