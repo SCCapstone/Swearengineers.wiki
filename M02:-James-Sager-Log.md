@@ -10,12 +10,6 @@
 * **Issue  9:  [Instructor New / Edit Problem](https://github.com/SCCapstone/Swearengineers/issues/9)**
 * **Issue 10:  [Link to Images and Data Store Info](https://github.com/SCCapstone/Swearengineers/issues/10)**
 
-
-
-
-
-
-
 &nbsp;
 
 &nbsp;
@@ -41,10 +35,10 @@
 
 ------
 ## 22 October
-### Resolved TA Issues with Milestone 5
-* Fixed issue with text labels and flipped images
+### Resolved [Issue 4](https://github.com/SCCapstone/Swearengineers/issues/4) with Milestone 5 - Rough Design
+* **Fix:  labeled, flipped, and improved quality of images.**
+* **[View on Google Gocs](https://drive.google.com/file/d/0B6a3seduz_OYLUJISzBfS05UbkU/view?usp=sharing)**
 
-#### [View on google docs](https://drive.google.com/file/d/0B6a3seduz_OYLUJISzBfS05UbkU/view?usp=sharing)
 &nbsp;
 
 &nbsp;
@@ -60,10 +54,9 @@
 
 ------
 ## 17 October
-### Resolved Instructor Issue with Milestone 6
-* Created:  Instructor New / Edit Question Screen for the Detailed Design Milestone
-
-#### [View the image](https://cloud.githubusercontent.com/assets/21075174/19531997/dc19c58c-9607-11e6-9429-dac22fa43863.png)
+### Resolved [Issue 6](https://github.com/SCCapstone/Swearengineers/issues/6) with Milestone 6 - Detailed Design
+### Created:  Instructor New / Edit Question Screen for the Detailed Design Milestone
+### [View the Image](https://cloud.githubusercontent.com/assets/21075174/19531997/dc19c58c-9607-11e6-9429-dac22fa43863.png)
 
 &nbsp;
 
@@ -71,13 +64,12 @@
 
 ------
 ## 10 October
-### Resolved TA's Issue with Milestone 6
+### Resolved [Issue 5](https://github.com/SCCapstone/Swearengineers/issues/5) with Milestone 6 - Detailed Design
 #### Added
 * Page links
 * Aspect ratio
 * Color Palette
 * Text Descriptions
-
 #### View the changes [here](https://github.com/SCCapstone/Swearengineers/wiki/Milestone-6:-Detailed-Design)
 
 &nbsp;
