@@ -9,6 +9,7 @@
 * **Issue  8:  [Add Details](https://github.com/SCCapstone/Swearengineers/issues/8)**
 * **Issue  9:  [Instructor New / Edit Problem](https://github.com/SCCapstone/Swearengineers/issues/9)**
 * **Issue 10:  [Link to Images and Data Store Info](https://github.com/SCCapstone/Swearengineers/issues/10)**
+### Spent some time reorganizing the wiki
 
 &nbsp;
 
@@ -45,7 +46,7 @@
 
 ------
 ## 18 October
-### Created draft of the UML / Architecture Milstone 
+### Draft of the UML / Architecture Milstone 
 ####[View on Google Docs](https://drive.google.com/open?id=0B8SFSFCE10tNeDFXeFdNOHF1d28)
 
 &nbsp;
@@ -55,7 +56,7 @@
 ------
 ## 17 October
 ### Resolved [Issue 6](https://github.com/SCCapstone/Swearengineers/issues/6) with Milestone 6 - Detailed Design
-### Created:  Instructor New / Edit Question Screen for the Detailed Design Milestone
+### Fix:  Created "Instructor New / Edit Question Screen" for the Detailed Design Milestone
 ### [View the Image](https://cloud.githubusercontent.com/assets/21075174/19531997/dc19c58c-9607-11e6-9429-dac22fa43863.png)
 
 &nbsp;
@@ -78,7 +79,7 @@
 
 ------
 ## 4 October
-### Draft of Milestone 7
+### Draft of Milestone 7 Final Requirements Document
 * [View current version](https://github.com/SCCapstone/Swearengineers/wiki/M7:-Requirements)
 * Almost **DIED** in a hurricane attempting to get to group meeting after not sleeping for two days.
 * Emailed client just to keep contact.
@@ -89,8 +90,9 @@
 
 ------
 ## 27 September
-### Group Meeting
+### Milestone 6: Detailed Design
 * Created a [Batch Upload Screen](https://cloud.githubusercontent.com/assets/21075174/18895843/c70dda80-84ea-11e6-8164-3e2d0063f38e.png) using a design program.
+### Meeting Notes:
 * The group decided on using Python to access the web app database.
 * The group decided on the Google Framework.
 
@@ -100,7 +102,7 @@
 
 ------
 ## 21 September
-### Group Meeting
+### Milestone 5 - Rough Design
 * Drew a [Batch Upload Screen](https://github.com/SCCapstone/Swearengineers/wiki/Milestone-5:-Rough-Designs#6) on scratch paper provided by Matthew.
 
 &nbsp;
@@ -109,11 +111,10 @@
 
 ------
 ## 13 September
-### Group Meeting
-* Skype meeting with client
+### Skype meeting with client
   * Client presented a [project vision](https://onedrive.live.com/view.aspx?resid=957F414536BFEDE5!67864&app=OneNote&authkey=!APIXSqK4m7JT8y0)
   * Web app interface was decided upon
-* Worked with Nate on the [Project Description](https://github.com/SCCapstone/Swearengineers/wiki/Project-Description) wiki page
+### Worked with Nate on the [Project Description](https://github.com/SCCapstone/Swearengineers/wiki) wiki page that was moved to the home page.
 
 
 &nbsp;
@@ -136,8 +137,8 @@
 
 ------
 ##6 Sept
-### Group meeting
-* Reviewed introduction email I created on Sept 1 with team.
+### Reviewed introduction email I created on Sept 1 with team.
+
 &nbsp;
 
 &nbsp;
@@ -154,7 +155,7 @@
 
 ------
 ##1 Sept
-### Created first revision of a "introduction email" for the client:  [HERE] (https://github.com/SCCapstone/Swearengineers/wiki/Introduction-Email)
+### Created first revision of a "introduction email" for the client:  [HERE] (https://github.com/SCCapstone/Swearengineers/wiki/M04:-Introduction-Email)
 * The new Wiki page (markdown) will be able to be inserted into email with a browser extension.
 &nbsp;
 
