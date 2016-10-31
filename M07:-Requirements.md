@@ -1,4 +1,4 @@
-## Contents
+## Contents<a name="toc"/>
 * [Database / Permissions / Authentication](#a)
   - [Database](#a1)
   - [Login Screen / New User Screens](#a2)
@@ -12,7 +12,12 @@
   - [Assignments Screen](#c2)
   - [New / Edit Problem Screen](#c3)
 * [Admin Control Screen](#d)
+  - [Admin Control Screen](#d1)
 * [Device and Testing Specifications](#e)
+  - [Devices](#e1]
+  - [Browsers](#e2]
+  - [Aspect Ratio](#e3]
+
 
 ----
 
@@ -67,7 +72,7 @@
  * Upload Assignments 
  * Tagging
 
-
+[Top](#toc)
 ----
 
 ## 3. Student Account Features<a name="b"/>
@@ -98,7 +103,8 @@
   - When the Latex in the data textbox changes, a preview is (re)generated
 * Python functions should be implemented to scrub any data inputted into the database
 
-
+_[top](#toc)_
+----
 
 
 ## 4. Instructor Account Features<a name="c"/>
@@ -120,14 +126,13 @@
   - When the Latex in the data textbox changes, a preview is (re)generated
 * Python functions should be implemented to scrub any data inputted into the database
 
+_[top](#toc)_
 ----
 
-       
-----
 
 ## 5. Admin Account Features<a name="d"/>
 
-### [Control Screen](https://github.com/SCCapstone/Swearengineers/wiki/M06:-Detailed-Design#f2)
+### [Control Screen](https://github.com/SCCapstone/Swearengineers/wiki/M06:-Detailed-Design#f2)<a name="d1"/>
 * Screen allows for search by category:
   - Instructor
   - Class
@@ -138,19 +143,23 @@
   - Remove
 * The functionality of instructor and student account types is included
 
+_[top](#toc)_
 ----
 
 ## 6. Device and Testing Specifications<a name="e"/>
 
-### Devices
+### Devices<a name="e1"/>
 * All screens of the application should be tested on the following following devices and browsers:
  * PC's
  * Macs
 
-### Browsers
+### Browsers<a name="e2"/>
  * Chrome _webkit_
  * Firefox _moz_
 
-### Aspect Ratio
+### Aspect Ratio<a name="e3"/>
 * Testing for Tablets and PCs
   - Range:  4:3 - 16:9
+
+
+_[top](#toc)_
