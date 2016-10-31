@@ -3,13 +3,29 @@
 &nbsp;
 
 ------
+## 31 October
+### Sent email update to client
+### Completed Milestone 9: Source Control
+* Updated index.html file
+* Added my name to helloworld.py
+* Ran the app locally
+* Uploaded to github
+
+
+&nbsp;
+
+&nbsp;
+
+------
 ## 30 October
 ### Closed 4 Issues with Milestone 7:  [Requirements Document](https://github.com/SCCapstone/Swearengineers/wiki/M07:-Requirements)
 * **Issue  7:  [Link to Design Images](https://github.com/SCCapstone/Swearengineers/issues/7)**
 * **Issue  8:  [Add Details](https://github.com/SCCapstone/Swearengineers/issues/8)**
 * **Issue  9:  [Instructor New / Edit Problem](https://github.com/SCCapstone/Swearengineers/issues/9)**
 * **Issue 10:  [Link to Images and Data Store Info](https://github.com/SCCapstone/Swearengineers/issues/10)**
-### Spent some time reorganizing the wiki
+
+#### Spent some time reorganizing the wiki
+#### Notes: Team talked about meeting on Sunday _( as well as current Tuesday meeting )_
 
 &nbsp;
 
