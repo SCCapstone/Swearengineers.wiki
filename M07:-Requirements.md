@@ -4,7 +4,7 @@
 * **[Authentication Screens](#b)**
   - [Login Screen](#b1)
   - [New User Screen](#b2)
-* [General User Permissions](#c)**
+* **[General User Permissions](#c)**
 * **[Student Account Features](#d)**
   - [Home Screen](#d1)
   - [Assignments Screen](#d2)
