@@ -1,9 +1,9 @@
 ## Table of Contents
 
 * [Database / Permissions / Authentication](#a)
-  - [Database](#a1)
+  - [Google Data Store](#a1)
   - [Login Screen / New User Screens](#a2)
-  - [General](#a3)
+  - [General Permissions](#a3)
 * [Student Account Features](#b)
   - [Home Screen](#b1)
   - [Assignments Screen](#b2)
@@ -12,70 +12,67 @@
   - [Home Screen](#c1)
   - [Assignments Screen](#c2)
   - [New / Edit Problem Screen](#c3)
-* [Admin Control Screen](#d)
+* [Admin Account Features](#d)
   - [Admin Control Screen](#d1)
 * [Device and Testing Specifications](#e)
   - [Devices](#e1)
   - [Browsers](#e2)
   - [Aspect Ratio](#e3)
+  - [Test Accounts](#e4)
 
 
 ----
 
-# Database <a name="a"/>
-* **[Google Datastore](https://en.wikipedia.org/wiki/Data_store)**
- * **[View detailed architecture](https://drive.google.com/file/d/0B8-jfl0WyRlLZGo2Z1ZMbk5BUTg/view)**
+# Database / Permissions / Authentication <a name="a"/>
 
-* A minimum of 5 test users have been created for testing
- * Admin
- * Instructor A
- * Student Associated only with Instructor A
- * Instructor B
- * Student Associated only with Instructor B
+## [Google Data Store](https://en.wikipedia.org/wiki/Data_store)<a name="a1"/>
+* **[View detailed architecture](https://drive.google.com/file/d/0B8-jfl0WyRlLZGo2Z1ZMbk5BUTg/view)**
+* **[View Test Account Information]((#e4)
 
-----
+## [Login and New User Screens](https://github.com/SCCapstone/Swearengineers/wiki/M06:-Detailed-Design#c)<a name="a2"/>
 
+### Login Screen
+* Password characters that are never visible
+* Python functions should be implemented to scrub any data that will become a query on database
+* A maximum amount of login attempts over a time-frame
+* Ability to create account
+* An email link to the administrator or appropriate tech response
 
-## 2.  Permissions / Authentication
+### New Student Screen
+* Should include a drop-down menu to select a class
+  - The instructor must accept this request within a time-frame
+    + Two weeks?
+* Instructors do not use the "new user screen"
+  - Instructor accounts can **only** be added by the administrator
 
-* **Login Screen**
- *  **[View the login screen](https://github.com/SCCapstone/Swearengineers/wiki/M06:-Detailed-Design#c)**
- * Characteristics
-  * Password characters that are never visible
-  * Python functions should be implemented to scrub any data that will become a query on database
-  * A maximum amount of login attempts over a time-frame
-  * Ability to create account
-  * An email link to the administrator or appropriate tech response
-
+## General Permissions<a name="a3"/>
 
 * Problems assigned through a given Instructor Account can only be viewed by:
- * Admin
- * Associated Student
- * Instructor
+ - Admin
+ - **Associated** Students
 
-* Students cannot see each-other's work or answers
-
-
-* New user screen 
- * Should include a drop-down menu to select a class
-  * The instructor must accept this request
-  * Instructor accounts should be added by the administrator
-
-
-
-* Have the following access over **only** their associated students:
- * Assign Work
- * View Work Progress
- * Modify associations (when the student joins/leaves the class)
+* Instructor accounts have following access over **only** their _associated_ students:
+ - Assign Work
+ - View Work Progress
+ - Modify associations (when the student joins/leaves the class)
  * Modify (specific) student information
   * Grade and leave feedback on student work
   * Manually modify grades/assignments/due dates/etc.
  * Upload Assignments 
  * Tagging
 
+* Students only have access to their own information
+  - Specifically students must **not** have access to:
+    + Other students information
+    + Answers _or other information stored in the data store_
+
+* Admin permissions defined **[here](#d)**.
+
+
+
 &nbsp;
 
-<p align ="right"><a href="https://github.com/SCCapstone/Swearengineers/wiki/M07:-Requirements"><i>^ table of contents</i></a></p>
+<p align ="right"><a href="/SCCapstone/Swearengineers/wiki/M07:-Requirements"><i>^ table of contents</i></a></p>
 
 ------
 
@@ -138,7 +135,7 @@
 
 &nbsp;
 
-<p align ="right"><a href="https://github.com/SCCapstone/Swearengineers/wiki/M07:-Requirements"><i>^ table of contents</i></a></p>
+<p align ="right"><a href="/SCCapstone/Swearengineers/wiki/M07:-Requirements"><i>^ table of contents</i></a></p>
 
 ------
 
@@ -159,8 +156,7 @@
 
 &nbsp;
 
-
-<p align ="right"><a href="https://github.com/SCCapstone/Swearengineers/wiki/M07:-Requirements"><i>^ table of contents</i></a></p>
+<p align ="right"><a href="/SCCapstone/Swearengineers/wiki/M07:-Requirements"><i>^ table of contents</i></a></p>
 
 ------
 
@@ -181,6 +177,13 @@
 * Testing for Tablets and PCs
   - Range:  4:3 - 16:9
 
+### Test Accounts<a name="e4"/>
+ * Admin
+ * Instructor A
+ * Student Associated only with Instructor A
+ * Instructor B
+ * Student Associated only with Instructor B
+
 &nbsp;
 
-<p align ="right"><a href="https://github.com/SCCapstone/Swearengineers/wiki/M07:-Requirements"><i>^ table of contents</i></a></p>
+<p align ="right"><a href="/SCCapstone/Swearengineers/wiki/M07:-Requirements"><i>^ table of contents</i></a></p>
