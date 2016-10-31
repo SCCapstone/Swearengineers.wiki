@@ -14,9 +14,9 @@
 * [Admin Control Screen](#d)
   - [Admin Control Screen](#d1)
 * [Device and Testing Specifications](#e)
-  - [Devices](#e1]
-  - [Browsers](#e2]
-  - [Aspect Ratio](#e3]
+  - [Devices](#e1)
+  - [Browsers](#e2)
+  - [Aspect Ratio](#e3)
 
 
 ----
