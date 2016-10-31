@@ -51,9 +51,7 @@ _Click one below to view_
  * **[Student Math Interface](https://github.com/SCCapstone/Swearengineers/wiki/M06:-Detailed-Design#d3)**
    - will have the ability to submit an answer to these problems which will be tested for accuracy
 
-* These buttons and will insert Latex into a visible textbox
-* When the Latex in the data textbox changes, a preview is (re)generated
-* Python functions should be implemented to scrub any data that will be inputted into the database
+
 
 ----
 
@@ -77,7 +75,6 @@ _Click one below to view_
 * Navigation link to return Home
 
 #### [Student Problem Screen](https://github.com/SCCapstone/Swearengineers/wiki/M06:-Detailed-Design#d3)
-* More features of this screen are also included in the **[Primary Features Section](#a)**
 * Students enter this screen from the assignment screen
 * The screen will include
   - a next button to advance to the next problem
@@ -85,6 +82,9 @@ _Click one below to view_
 * Once the end of the assignment is reached, the next button will be replaced by a complete button
 * A problem number will be displayed in the format:  1 of 10
 * Navigation Home or to Assignments Screen
+* Buttons and will allow the insertion of Latex into a visible textbox
+  - When the Latex in the data textbox changes, a preview is (re)generated
+* Python functions should be implemented to scrub any data inputted into the database
 
 
 
@@ -104,6 +104,11 @@ _Click one below to view_
   - Clicking on the due date should allow the instructor to change the due date
   
 #### [Instructor New / Edit Problem](https://github.com/SCCapstone/Swearengineers/wiki/M06:-Detailed-Design#e4)
+* Buttons and will allow the insertion of Latex into a visible textbox
+  - When the Latex in the data textbox changes, a preview is (re)generated
+* Python functions should be implemented to scrub any data inputted into the database
+
+----
 
 * Have the following access over **only** their associated students:
  * Assign Work
