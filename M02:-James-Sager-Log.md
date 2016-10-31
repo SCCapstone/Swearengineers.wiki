@@ -4,7 +4,7 @@
 
 ------
 ## 31 October
-### Closed [Issue 11](https://github.com/SCCapstone/Swearengineers/issues/11) with [Milestone 8 - Architecture](https://github.com/SCCapstone/Swearengineers/wiki/M08:-Architecture)
+### Resolved [Issue 11](https://github.com/SCCapstone/Swearengineers/issues/11) with [Milestone 8 - Architecture](https://github.com/SCCapstone/Swearengineers/wiki/M08:-Architecture)
 * Added images of the PDF and Download Link from Github (as opposed to google docs)
 
 ### Sent email update to client
@@ -21,7 +21,7 @@
 
 ------
 ## 30 October
-### Closed 4 Issues with Milestone 7:  [Requirements Document](https://github.com/SCCapstone/Swearengineers/wiki/M07:-Requirements)
+### Resolved 4 Issues with Milestone 7:  [Requirements Document](https://github.com/SCCapstone/Swearengineers/wiki/M07:-Requirements)
 * **[Issue  7](https://github.com/SCCapstone/Swearengineers/issues/7):  Link to Design Images**
 * **[Issue  8](https://github.com/SCCapstone/Swearengineers/issues/8):  Add Details**
 * **[Issue  9](https://github.com/SCCapstone/Swearengineers/issues/9):  Instructor New / Edit Problem**
