@@ -25,13 +25,14 @@
 
 # Database / Permissions / Authentication <a name="a"/>
 
-## [Google Data Store](https://en.wikipedia.org/wiki/Data_store)<a name="a1"/>
-* **[View detailed architecture](https://drive.google.com/file/d/0B8-jfl0WyRlLZGo2Z1ZMbk5BUTg/view)**
-* **[View Test Account Information]((#e4)
+## Google Data Store
+* **[View Google Data Store Information on Wikipedie](https://en.wikipedia.org/wiki/Data_store)<a name="a1"/>
+* **[View our detailed architecture design](https://drive.google.com/file/d/0B8-jfl0WyRlLZGo2Z1ZMbk5BUTg/view)**
+* **[View our test account requirements]((#e4)
 
-## [Login and New User Screens](https://github.com/SCCapstone/Swearengineers/wiki/M06:-Detailed-Design#c)<a name="a2"/>
+## Login and New User Screens<a name="a2"/>
 
-### Login Screen
+### [Login Screen](https://github.com/SCCapstone/Swearengineers/wiki/M06:-Detailed-Design#c)
 * Password characters that are never visible
 * Python functions should be implemented to scrub any data that will become a query on database
 * A maximum amount of login attempts over a time-frame
