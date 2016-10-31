@@ -1,20 +1,20 @@
 ## Table of Contents
 
-####[Data Store](#a)
-####[Authentication Screens](#b)
+* [Data Store](#a)
+* [Authentication Screens](#b)
   - [Login Screen](#b1)
   - [New User Screen](#b2)
-####[General User Permissions](#c)
-####[Student Account Features](#d)
+* [General User Permissions](#c)
+* [Student Account Features](#d)
   - [Home Screen](#d1)
   - [Assignments Screen](#d2)
   - [Problem Screen](#d3)
-####[Instructor Account Features](#e)
+* [Instructor Account Features](#e)
   - [Home Screen](#e1)
   - [Assignments Screen](#e2)
   - [New / Edit Problem Screen](#e3)
-####[Admin Account Features](#f)**
-####[Device and Testing Specifications](#g)
+* [Admin Account Features](#f)**
+* [Device and Testing Specifications](#g)
   - [Devices](#g1)
   - [Browsers](#g2)
   - [Aspect Ratios](#g3)
