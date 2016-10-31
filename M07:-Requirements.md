@@ -75,7 +75,7 @@
 
 ----
 <center>[^ back to top](#toc)</center>
-<p align ="right" href="#toc">^back to top</p>
+<a align ="right" href="#toc">^back to top</a>
 
 
 ## 3. Student Account Features<a name="b"/>
