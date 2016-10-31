@@ -139,11 +139,17 @@
 * For each assignment, the following options should be listed:
   - Clicking an Assignment Title should forward to the edit problems screen
   - Clicking on the due date should allow the instructor to change the due date
+  - An option to delete the Assignment should be in place with a confirmation
   
 ### [Instructor New / Edit Problem](https://github.com/SCCapstone/Swearengineers/wiki/M06:-Detailed-Design#e4)<a name="e3"/>
+* [C.R.U.D. Functionality](https://en.wikipedia.org/wiki/Create,_read,_update_and_delete)
 * Buttons and will allow the insertion of Latex into a visible textbox
-  - When the Latex in the data textbox changes, a preview is (re)generated
+  - When the Latex in the data textbox changes, a preview is (re)generated locally
 * Python functions should be implemented to scrub any data inputted into the database
+* Navigation Buttons at Bottom of the Screen
+  - Next
+  - Previous
+  - Complete
 
 
 &nbsp;
