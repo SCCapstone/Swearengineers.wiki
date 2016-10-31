@@ -78,7 +78,6 @@
 <p align ="right"><a href="#toc"><i>^ table of contents</i></a></p>
 
 ------
-&nbsp;
 
 &nbsp;
 
