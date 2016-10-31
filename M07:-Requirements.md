@@ -26,9 +26,9 @@
 # Database / Permissions / Authentication <a name="a"/>
 
 ## Google Data Store
-* **[View Google Data Store Information on Wikipedie](https://en.wikipedia.org/wiki/Data_store)<a name="a1"/>
-* **[View our detailed architecture design](https://drive.google.com/file/d/0B8-jfl0WyRlLZGo2Z1ZMbk5BUTg/view)**
-* **[View our test account requirements]((#e4)
+* **[General Google Data Store Info](https://en.wikipedia.org/wiki/Data_store)<a name="a1"/>
+* **[Our Detailed Design](https://drive.google.com/file/d/0B8-jfl0WyRlLZGo2Z1ZMbk5BUTg/view)**
+* **[Test Account Requirements]((#e4)**
 
 ## Login and New User Screens<a name="a2"/>
 
