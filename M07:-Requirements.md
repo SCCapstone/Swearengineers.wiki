@@ -78,11 +78,9 @@
  - Leave feedback
  - Tagging
 
-### Students
+### Student Permissions
 * Only have access to their own information
-  - Specifically students must **not** have access to:
-    + Answers loaded by the application _or any other information stored in the data store_
-
+* Must **not** have access to answers loaded by the application _or any other information stored in the data store_
 
 
 &nbsp;
@@ -128,7 +126,7 @@
 
 &nbsp;
 
-## Instructor Account Features<a name="e"/>
+# Instructor Account Features<a name="e"/>
 ### [Instructor Home Screen](https://github.com/SCCapstone/Swearengineers/wiki/M06:-Detailed-Design#e1)<a name="e1"/>
 * For each class the following options should be listed:
   - Assignments
@@ -156,7 +154,7 @@
 
 &nbsp;
 
-## Admin Account Features<a name="f"/>
+# Admin Account Features<a name="f"/>
 
 ### [Control Screen](https://github.com/SCCapstone/Swearengineers/wiki/M06:-Detailed-Design#f2)
 * Screen allows for search by category:
@@ -177,7 +175,7 @@
 
 &nbsp;
 
-## Device and Testing Specifications<a name="g"/>
+# Device and Testing Specifications<a name="g"/>
 
 ### Testing Devices<a name="g1"/>
  * PC
