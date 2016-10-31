@@ -44,12 +44,12 @@
 
 ## 3. Student Account Features
 
-#### [Student Home Screen](https://github.com/SCCapstone/Swearengineers/wiki/M06:-Detailed-Design#d1)
+### [Student Home Screen](https://github.com/SCCapstone/Swearengineers/wiki/M06:-Detailed-Design#d1)
 * Central Content should be class selection
  - Selecting a class will take the student to that class's Assignment Screen
 * Under each class will be a summary of 3 next pending assignments 
 
-#### [Student Assignments Screen](https://github.com/SCCapstone/Swearengineers/wiki/M06:-Detailed-Design#d2)
+### [Student Assignments Screen](https://github.com/SCCapstone/Swearengineers/wiki/M06:-Detailed-Design#d2)
 * Selecting a pending assignment should take the student to the problem screen and start the assignment
 * All previous and pending assignments for a class can be viewed from this page
  - A due date should be displayed for pending assignments
@@ -58,7 +58,7 @@
 * Instructor info section at top _ including an email link for questions_
 * Navigation link to return Home
 
-#### [Student Problem Screen](https://github.com/SCCapstone/Swearengineers/wiki/M06:-Detailed-Design#d3)
+### [Student Problem Screen](https://github.com/SCCapstone/Swearengineers/wiki/M06:-Detailed-Design#d3)
 * Students enter this screen from the assignment screen
 * The screen will include
   - a next button to advance to the next problem
@@ -74,7 +74,7 @@
 
 
 ## 4. Instructor Account Features
-#### [Instructor Home Screen](https://github.com/SCCapstone/Swearengineers/wiki/M06:-Detailed-Design#e1)
+### [Instructor Home Screen](https://github.com/SCCapstone/Swearengineers/wiki/M06:-Detailed-Design#e1)
 * For each class the following options should be listed:
   - Assignments
     + Forwards to the Assignments page
@@ -82,12 +82,12 @@
     + **A page will be added to View / Modify Grades for all students**
   - Requests for new enrolment to the class
 
-#### [Instructor Assignments](https://github.com/SCCapstone/Swearengineers/wiki/M06:-Detailed-Design#e2)
+### [Instructor Assignments](https://github.com/SCCapstone/Swearengineers/wiki/M06:-Detailed-Design#e2)
 * For each assignment, the following options should be listed:
   - Clicking an Assignment Title should forward to the edit problems screen
   - Clicking on the due date should allow the instructor to change the due date
   
-#### [Instructor New / Edit Problem](https://github.com/SCCapstone/Swearengineers/wiki/M06:-Detailed-Design#e4)
+### [Instructor New / Edit Problem](https://github.com/SCCapstone/Swearengineers/wiki/M06:-Detailed-Design#e4)
 * Buttons and will allow the insertion of Latex into a visible textbox
   - When the Latex in the data textbox changes, a preview is (re)generated
 * Python functions should be implemented to scrub any data inputted into the database
