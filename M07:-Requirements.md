@@ -1,5 +1,4 @@
-## Requirements 
-### Table of Contents
+## Table of Contents
 
 * [Database / Permissions / Authentication](#a)
   - [Database](#a1)
