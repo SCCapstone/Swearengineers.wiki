@@ -40,11 +40,11 @@
 * An email link to the administrator or appropriate tech response
 
 ### New Student Screen
-* To be added at a later date
-* Include a drop-down menu to select a class
-  - The instructor must accept this request within a time-frame
-    + Two weeks?
-* Instructors do not use the "new user screen"
+#### _To be added at a **later** date_
+* Include a search for class feature
+  - The instructor must accept a request to join a class within a time-frame
+    + Two weeks?  A month?
+* Instructors do **not** use the "new user screen"
   - Instructor accounts **only** added by the administrator
 
 ## General Permissions<a name="a3"/>
