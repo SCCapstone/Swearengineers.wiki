@@ -75,7 +75,7 @@
 
 &nbsp;
 
-<p align ="right"><a href="#toc"><i>^ table of contents</i></a></p>
+<p align ="right"><a href="https://github.com/SCCapstone/Swearengineers/wiki/M07:-Requirements"><i>^ table of contents</i></a></p>
 
 ------
 
@@ -111,7 +111,7 @@
 
 &nbsp;
 
-<p align ="right"><a href="#toc"><i>^ table of contents</i></a></p>
+<p align ="right"><a href="/wiki/M07:-Requirements"><i>^ table of contents</i></a></p>
 
 ------
 
@@ -139,7 +139,7 @@
 
 &nbsp;
 
-<p align ="right"><a href="#toc"><i>^ table of contents</i></a></p>
+<p align ="right"><a href="https://github.com/SCCapstone/Swearengineers/wiki/M07:-Requirements"><i>^ table of contents</i></a></p>
 
 ------
 
@@ -161,7 +161,7 @@
 &nbsp;
 
 
-<p align ="right"><a href="#toc"><i>^ table of contents</i></a></p>
+<p align ="right"><a href="https://github.com/SCCapstone/Swearengineers/wiki/M07:-Requirements"><i>^ table of contents</i></a></p>
 
 ------
 
