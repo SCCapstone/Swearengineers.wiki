@@ -1,4 +1,4 @@
-## Contents<a name="toc"/>
+## Table of Contents<a name="toc"/>
 * [Database / Permissions / Authentication](#a)
   - [Database](#a1)
   - [Login Screen / New User Screens](#a2)
