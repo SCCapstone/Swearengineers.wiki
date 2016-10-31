@@ -1,3 +1,5 @@
+# Requirements Documentation
+----
 ## Table of Contents<a name="toc"/>
 * [Database / Permissions / Authentication](#a)
   - [Database](#a1)
@@ -21,7 +23,7 @@
 
 ----
 
-## 1.  Database <a name="a"/>
+# Database <a name="a"/>
 * **[Google Datastore](https://en.wikipedia.org/wiki/Data_store)**
  * **[View detailed architecture](https://drive.google.com/file/d/0B8-jfl0WyRlLZGo2Z1ZMbk5BUTg/view)**
 
