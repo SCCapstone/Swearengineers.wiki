@@ -74,7 +74,7 @@
 
 
 ----
-<a style="display: block; text-align: right" href="#toc">^ back to top</a>
+<span style="display: block; text-align: right" href="#toc">^ back to top</span>
 
 
 ## 3. Student Account Features<a name="b"/>
