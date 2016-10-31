@@ -74,7 +74,7 @@
 
 
 ----
-<span style="display: block; text-align: right" href="#toc">^ back to top</span>
+->[^ back to top](#toc)<-
 
 
 ## 3. Student Account Features<a name="b"/>
