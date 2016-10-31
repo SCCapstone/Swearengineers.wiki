@@ -1,5 +1,5 @@
 [toc]:https://github.com/SCCapstone/Swearengineers/wiki/M07:-Requirements
-## Table of Contents<a name="toc"/>
+## Table of Contents
 
 * [Database / Permissions / Authentication](#a)
   - [Database](#a1)
