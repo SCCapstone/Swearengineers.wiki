@@ -72,8 +72,10 @@
  * Upload Assignments 
  * Tagging
 
-[Top](#toc)
+
 ----
+[^ top](#toc)
+
 
 ## 3. Student Account Features<a name="b"/>
 
@@ -103,9 +105,9 @@
   - When the Latex in the data textbox changes, a preview is (re)generated
 * Python functions should be implemented to scrub any data inputted into the database
 
-_[top](#toc)_
-----
 
+----
+_[^ top](#toc)_
 
 ## 4. Instructor Account Features<a name="c"/>
 ### [Instructor Home Screen](https://github.com/SCCapstone/Swearengineers/wiki/M06:-Detailed-Design#e1)<a name="c1"/>
