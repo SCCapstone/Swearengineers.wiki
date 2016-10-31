@@ -39,15 +39,15 @@
 
 # Authentication Screens<a name="c"/>
 
-## [Login Screen](https://github.com/SCCapstone/Swearengineers/wiki/M06:-Detailed-Design#c)
+### [Login Screen](https://github.com/SCCapstone/Swearengineers/wiki/M06:-Detailed-Design#c)
 * Password characters that are never visible
 * Python functions should be implemented to scrub any data that will become a query on database
 * A maximum amount of login attempts over a time-frame
 * Ability to create account
 * An email link to the administrator or appropriate tech response
 
-## New Student Screen 
-### _To be added at a **later** date_
+### New Student Screen
+ _To be added at a **later** date_
 * Include a search for class feature
 * The instructor must accept a request to join a class within a time-frame
     - Two weeks?  A month?
