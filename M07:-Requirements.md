@@ -77,10 +77,10 @@
 ### [Instructor Home Screen](https://github.com/SCCapstone/Swearengineers/wiki/M06:-Detailed-Design#e1)
 * For each class the following options should be listed:
   - Assignments
-    + Forwards to the Assignments page
+    + Forwards to the Assignments page for a particular class
   - Student Progress
-    + **A page will be added to View / Modify Grades for all students**
-  - Requests for new enrolment to the class
+    + **A page will be added later to View / Modify Grades for all students**
+  - Student requests for enrollment to the class
 
 ### [Instructor Assignments](https://github.com/SCCapstone/Swearengineers/wiki/M06:-Detailed-Design#e2)
 * For each assignment, the following options should be listed:
