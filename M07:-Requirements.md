@@ -183,6 +183,5 @@
   - Range:  4:3 - 16:9
 
 &nbsp;
-[hi][1]
-<p align ="right"><a href="#1"><i>^ table of contents</i></a></p>
-[1]: https://github.com/SCCapstone/Swearengineers/wiki/M07:-Requirements
+
+<p align ="right"><a href="https://github.com/SCCapstone/Swearengineers/wiki/M07:-Requirements"><i>^ table of contents</i></a></p>
