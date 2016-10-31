@@ -1,7 +1,7 @@
 # Math Quizzes
 ____
 
-## Page Links
+## Contents
 * [Aspect Ratio](#a)
 * [Color Palette](#b)
 * [Login Screen](#c)
