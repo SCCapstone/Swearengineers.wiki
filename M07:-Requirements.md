@@ -74,7 +74,7 @@
 
 
 ----
-<p align ="right"><a href="#toc">^top</a></p>
+<p align ="right"><a href="#toc"><i>^ table of contents</i></a></p>
 ## 3. Student Account Features<a name="b"/>
 
 ### [Student Home Screen](https://github.com/SCCapstone/Swearengineers/wiki/M06:-Detailed-Design#d1)<a name="b1"/>
