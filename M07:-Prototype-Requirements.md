@@ -1,4 +1,4 @@
-# Semester Prototype Requirements
+# Semester Prototype
 #### ~~Crossed off~~ elements may be re-added, time permitting
 ### [View the Full Requirements Document](https://github.com/SCCapstone/Swearengineers/wiki/M07:-Requirements)
 
