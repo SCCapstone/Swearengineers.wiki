@@ -92,11 +92,11 @@ _Click one below to view_
 ### Instructor Account Features
 #### [Instructor Home Screen](https://github.com/SCCapstone/Swearengineers/wiki/M06:-Detailed-Design#e1)
 * For each class the following options should be listed:
- * Assignments
-  * Forwards to the Assignments page
- * Student Progress
-  * **A page will be added to View / Modify Grades for all students**
- * Requests for new enrolment to the class
+  - Assignments
+    + Forwards to the Assignments page
+  - Student Progress
+    + **A page will be added to View / Modify Grades for all students**
+  - Requests for new enrolment to the class
 
 #### [Instructor Assignments](https://github.com/SCCapstone/Swearengineers/wiki/M06:-Detailed-Design#e2)
 * For each assignment, the following options should be listed:
