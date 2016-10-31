@@ -73,7 +73,7 @@
  * Upload Assignments 
  * Tagging
 
-
+&nbsp;
 
 <p align ="right"><a href="#toc"><i>^ table of contents</i></a></p>
 
@@ -109,6 +109,7 @@
   - When the Latex in the data textbox changes, a preview is (re)generated
 * Python functions should be implemented to scrub any data inputted into the database
 
+&nbsp;
 
 <p align ="right"><a href="#toc"><i>^ table of contents</i></a></p>
 
@@ -135,6 +136,9 @@
   - When the Latex in the data textbox changes, a preview is (re)generated
 * Python functions should be implemented to scrub any data inputted into the database
 
+
+&nbsp;
+
 <p align ="right"><a href="#toc"><i>^ table of contents</i></a></p>
 
 ------
@@ -153,6 +157,8 @@
   - Manipulate (Associate)
   - Remove
 * The functionality of instructor and student account types is included
+
+&nbsp;
 
 
 <p align ="right"><a href="#toc"><i>^ table of contents</i></a></p>
@@ -176,5 +182,6 @@
 * Testing for Tablets and PCs
   - Range:  4:3 - 16:9
 
+&nbsp;
 
-_[top](#toc)_
+<p align ="right"><a href="#toc"><i>^ table of contents</i></a></p>
