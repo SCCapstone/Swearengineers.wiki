@@ -1,5 +1,5 @@
 ##Oct 25th
-- Pull and push form github
+- Created a hello world python file. Pushed it to the github. Then edited it and committed and pushed it back. Once Jory edited it I pulled it to my local files.
 
 ##Oct 18th
 - UML document 
