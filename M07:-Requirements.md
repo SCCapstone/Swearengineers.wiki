@@ -1,6 +1,5 @@
-# Requirements Documentation
-----
-## Table of Contents<a name="toc"/>
+# Requirements Table of Contents
+
 * [Database / Permissions / Authentication](#a)
   - [Database](#a1)
   - [Login Screen / New User Screens](#a2)
@@ -77,7 +76,7 @@
 
 ----
 <p align ="right"><a href="#toc"><i>^ table of contents</i></a></p>
-## 3. Student Account Features<a name="b"/>
+# Student Account Features<a name="b"/>
 
 ### [Student Home Screen](https://github.com/SCCapstone/Swearengineers/wiki/M06:-Detailed-Design#d1)<a name="b1"/>
 * Central Content should be class selection
