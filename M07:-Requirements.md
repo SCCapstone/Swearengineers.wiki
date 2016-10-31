@@ -110,10 +110,13 @@
 * Python functions should be implemented to scrub any data inputted into the database
 
 
-----
-_[^ top](#toc)_
+<p align ="right"><a href="#toc"><i>^ table of contents</i></a></p>
 
-## 4. Instructor Account Features<a name="c"/>
+------
+
+&nbsp;
+
+## Instructor Account Features<a name="c"/>
 ### [Instructor Home Screen](https://github.com/SCCapstone/Swearengineers/wiki/M06:-Detailed-Design#e1)<a name="c1"/>
 * For each class the following options should be listed:
   - Assignments
@@ -132,11 +135,13 @@ _[^ top](#toc)_
   - When the Latex in the data textbox changes, a preview is (re)generated
 * Python functions should be implemented to scrub any data inputted into the database
 
-_[top](#toc)_
-----
+<p align ="right"><a href="#toc"><i>^ table of contents</i></a></p>
 
+------
 
-## 5. Admin Account Features<a name="d"/>
+&nbsp;
+
+## Admin Account Features<a name="d"/>
 
 ### [Control Screen](https://github.com/SCCapstone/Swearengineers/wiki/M06:-Detailed-Design#f2)<a name="d1"/>
 * Screen allows for search by category:
@@ -149,10 +154,14 @@ _[top](#toc)_
   - Remove
 * The functionality of instructor and student account types is included
 
-_[top](#toc)_
-----
 
-## 6. Device and Testing Specifications<a name="e"/>
+<p align ="right"><a href="#toc"><i>^ table of contents</i></a></p>
+
+------
+
+&nbsp;
+
+## Device and Testing Specifications<a name="e"/>
 
 ### Devices<a name="e1"/>
 * All screens of the application should be tested on the following following devices and browsers:
