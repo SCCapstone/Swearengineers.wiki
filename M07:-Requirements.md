@@ -74,10 +74,11 @@
  * Tagging
 
 
+
+<p align ="right"><a href="#toc"><i>^ table of contents</i></a></p>
 ----
 
 # Student Account Features<a name="b"/>
-<p align ="right"><a href="#toc"><i>^ table of contents</i></a></p>
 
 ### [Student Home Screen](https://github.com/SCCapstone/Swearengineers/wiki/M06:-Detailed-Design#d1)<a name="b1"/>
 * Central Content should be class selection
