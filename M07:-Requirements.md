@@ -77,16 +77,12 @@
 
 <p align ="right"><a href="#toc"><i>^ table of contents</i></a></p>
 
-&nbsp;
-
-&nbsp;
-
 ------
+&nbsp;
+
+&nbsp;
+
 # Student Account Features<a name="b"/>
-
-&nbsp;
-
-&nbsp;
 
 ### [Student Home Screen](https://github.com/SCCapstone/Swearengineers/wiki/M06:-Detailed-Design#d1)<a name="b1"/>
 * Central Content should be class selection
