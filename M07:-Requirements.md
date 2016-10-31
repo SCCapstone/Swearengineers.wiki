@@ -43,7 +43,7 @@
 ----
 
 
-## 3.  Primary Feature:  Math Interfaces 
+## 3.  Math Interface Feature
 * Exists on the Instructor and Student Accounts for input  
 _Click one below to view_
  * **[Instructor Math Interface](https://github.com/SCCapstone/Swearengineers/wiki/M06:-Detailed-Design#e4)**
