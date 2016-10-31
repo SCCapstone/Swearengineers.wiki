@@ -24,7 +24,7 @@
 
 ----
 
-## Data Store <a name="a"/>
+# Data Store <a name="a"/>
 * **[General Google Data Store Info](https://en.wikipedia.org/wiki/Data_store)** 
 * **[Our Detailed Design](https://drive.google.com/file/d/0B8-jfl0WyRlLZGo2Z1ZMbk5BUTg/view)**
 * **[Test Account Requirements](#g4)**
@@ -61,7 +61,7 @@
 
 &nbsp;
 
-## General Permissions<a name="c"/>
+# General Permissions<a name="c"/>
 
 ### Admin permissions are defined in the **[Admin Section](#f)**.
 
