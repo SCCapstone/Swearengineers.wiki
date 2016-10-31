@@ -3,8 +3,26 @@
 &nbsp;
 
 ------
+## 30 October
+### Closed 4 Issues with Milestone 7:  [Requirements Document](https://github.com/SCCapstone/Swearengineers/wiki/M07:-Requirements)
+* **Issue  7:  [Link to Design Images](https://github.com/SCCapstone/Swearengineers/issues/7)**
+* **Issue  8:  [Add Details](https://github.com/SCCapstone/Swearengineers/issues/8)**
+* **Issue  9:  [Instructor New / Edit Problem](https://github.com/SCCapstone/Swearengineers/issues/9)**
+* **Issue 10:  [Link to Images and Data Store Info](https://github.com/SCCapstone/Swearengineers/issues/10)**
+
+
+
+
+
+
+
+&nbsp;
+
+&nbsp;
+
+------
 ## 23 October
-### Google Cloud Platform
+### Google Cloud Platform Testing
 * Ran demo "Hello Worlds" app
   * plural in case aliens are watching, of course
   * this was done from the google web interface
