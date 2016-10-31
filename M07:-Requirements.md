@@ -74,10 +74,7 @@
 
 
 ----
-<center>[^ back to top](#toc)</center>
-<p align ="right"><a href="#toc">^back to top</a></p>
-
-
+<p align ="right"><a href="#toc">^top</a></p>
 ## 3. Student Account Features<a name="b"/>
 
 ### [Student Home Screen](https://github.com/SCCapstone/Swearengineers/wiki/M06:-Detailed-Design#d1)<a name="b1"/>
