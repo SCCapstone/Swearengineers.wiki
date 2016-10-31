@@ -42,23 +42,7 @@
 
 ----
 
-
-## 3.  Math Interface Feature
-* Exists on the Instructor and Student Accounts for input  
-_Click one below to view_
- * **[Instructor Math Interface](https://github.com/SCCapstone/Swearengineers/wiki/M06:-Detailed-Design#e4)**
-   - will have the ability to create and edit problems
- * **[Student Math Interface](https://github.com/SCCapstone/Swearengineers/wiki/M06:-Detailed-Design#d3)**
-   - will have the ability to submit an answer to these problems which will be tested for accuracy
-
-
-
-----
-
-## 4. Features by Account Type
-
-
-### Student Account Features
+## 3. Student Account Features
 
 #### [Student Home Screen](https://github.com/SCCapstone/Swearengineers/wiki/M06:-Detailed-Design#d1)
 * Central Content should be class selection
@@ -89,7 +73,7 @@ _Click one below to view_
 
 
 
-### Instructor Account Features
+## 4. Instructor Account Features
 #### [Instructor Home Screen](https://github.com/SCCapstone/Swearengineers/wiki/M06:-Detailed-Design#e1)
 * For each class the following options should be listed:
   - Assignments
@@ -123,7 +107,7 @@ _Click one below to view_
 
 
 
-### Admin Features
+## 5. Admin Account Features
 * Account with the abilities to perform the following functions on accounts and data:
   * Create
   * Manipulate (Associate)
@@ -132,7 +116,7 @@ _Click one below to view_
 
 ----
 
-## 5. Devices and Browsers
+## 6. Devices and Browsers
 * All screens of the application should be tested on the following following devices and browsers:
  * PC's
  * Macs
