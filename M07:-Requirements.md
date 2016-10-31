@@ -1,4 +1,3 @@
-[toc]:https://github.com/SCCapstone/Swearengineers/wiki/M07:-Requirements
 ## Table of Contents
 
 * [Database / Permissions / Authentication](#a)
@@ -185,4 +184,5 @@
 
 &nbsp;
 
-<p align ="right"><a href="#toc"><i>^ table of contents</i></a></p>
+<p align ="right"><a href="#1"><i>^ table of contents</i></a></p>
+[1]: https://github.com/SCCapstone/Swearengineers/wiki/M07:-Requirements
