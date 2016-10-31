@@ -1,6 +1,6 @@
 ## Table of Contents
 
-**[Data Store](#a)**
+#### [Data Store](#a)
 **[Authentication Screens](#b)**
   - [Login Screen](#b1)
   - [New User Screen](#b2)
