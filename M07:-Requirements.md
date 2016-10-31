@@ -74,7 +74,7 @@
 
 
 ----
-[^ top](#toc)
+<p style="text-align: right">[^ top](#toc)</p>
 
 
 ## 3. Student Account Features<a name="b"/>
