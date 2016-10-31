@@ -1,7 +1,22 @@
-# Requirements Document
+## Contents
+* [Database / Permissions / Authentication](#a)
+  - [Database](#a1)
+  - [Login Screen / New User Screens](#a2)
+  - [General](#a3)
+* [Student Account Features](#b)
+  - [Home Screen](#b1)
+  - [Assignments Screen](#b2)
+  - [Problem Screen](#b3)
+* [Instructor Account Features](#c)
+  - [Home Screen](#c1)
+  - [Assignments Screen](#c2)
+  - [New / Edit Problem Screen](#c3)
+* [Admin Control Screen](#d)
+* [Device and Testing Specifications](#e)
+
 ----
 
-## 1.  Database 
+## 1.  Database <a name="a"/>
 * **[Google Datastore](https://en.wikipedia.org/wiki/Data_store)**
  * **[View detailed architecture](https://drive.google.com/file/d/0B8-jfl0WyRlLZGo2Z1ZMbk5BUTg/view)**
 
@@ -40,16 +55,29 @@
   * The instructor must accept this request
   * Instructor accounts should be added by the administrator
 
+
+
+* Have the following access over **only** their associated students:
+ * Assign Work
+ * View Work Progress
+ * Modify associations (when the student joins/leaves the class)
+ * Modify (specific) student information
+  * Grade and leave feedback on student work
+  * Manually modify grades/assignments/due dates/etc.
+ * Upload Assignments 
+ * Tagging
+
+
 ----
 
-## 3. Student Account Features
+## 3. Student Account Features<a name="b"/>
 
-### [Student Home Screen](https://github.com/SCCapstone/Swearengineers/wiki/M06:-Detailed-Design#d1)
+### [Student Home Screen](https://github.com/SCCapstone/Swearengineers/wiki/M06:-Detailed-Design#d1)<a name="b1"/>
 * Central Content should be class selection
  - Selecting a class will take the student to that class's Assignment Screen
 * Under each class will be a summary of 3 next pending assignments 
 
-### [Student Assignments Screen](https://github.com/SCCapstone/Swearengineers/wiki/M06:-Detailed-Design#d2)
+### [Student Assignments Screen](https://github.com/SCCapstone/Swearengineers/wiki/M06:-Detailed-Design#d2)<a name="b2"/>
 * Selecting a pending assignment should take the student to the problem screen and start the assignment
 * All previous and pending assignments for a class can be viewed from this page
  - A due date should be displayed for pending assignments
@@ -58,7 +86,7 @@
 * Instructor info section at top _ including an email link for questions_
 * Navigation link to return Home
 
-### [Student Problem Screen](https://github.com/SCCapstone/Swearengineers/wiki/M06:-Detailed-Design#d3)
+### [Student Problem Screen](https://github.com/SCCapstone/Swearengineers/wiki/M06:-Detailed-Design#d3)<a name="b3"/>
 * Students enter this screen from the assignment screen
 * The screen will include
   - a next button to advance to the next problem
@@ -73,8 +101,8 @@
 
 
 
-## 4. Instructor Account Features
-### [Instructor Home Screen](https://github.com/SCCapstone/Swearengineers/wiki/M06:-Detailed-Design#e1)
+## 4. Instructor Account Features<a name="c"/>
+### [Instructor Home Screen](https://github.com/SCCapstone/Swearengineers/wiki/M06:-Detailed-Design#e1)<a name="c1"/>
 * For each class the following options should be listed:
   - Assignments
     + Forwards to the Assignments page for a particular class
@@ -82,43 +110,47 @@
     + **A page will be added later to View / Modify Grades for all students**
   - Student requests for enrollment to the class
 
-### [Instructor Assignments](https://github.com/SCCapstone/Swearengineers/wiki/M06:-Detailed-Design#e2)
+### [Instructor Assignments](https://github.com/SCCapstone/Swearengineers/wiki/M06:-Detailed-Design#e2)<a name="c2"/>
 * For each assignment, the following options should be listed:
   - Clicking an Assignment Title should forward to the edit problems screen
   - Clicking on the due date should allow the instructor to change the due date
   
-### [Instructor New / Edit Problem](https://github.com/SCCapstone/Swearengineers/wiki/M06:-Detailed-Design#e4)
+### [Instructor New / Edit Problem](https://github.com/SCCapstone/Swearengineers/wiki/M06:-Detailed-Design#e4)<a name="c3"/>
 * Buttons and will allow the insertion of Latex into a visible textbox
   - When the Latex in the data textbox changes, a preview is (re)generated
 * Python functions should be implemented to scrub any data inputted into the database
 
 ----
 
-* Have the following access over **only** their associated students:
- * Assign Work
- * View Work Progress
- * Modify associations (when the student joins/leaves the class)
- * Modify (specific) student information
-  * Grade and leave feedback on student work
-  * Manually modify grades/assignments/due dates/etc.
- * Upload Assignments 
- * Tagging
        
+----
 
+## 5. Admin Account Features<a name="d"/>
 
-
-## 5. Admin Account Features
-* Account with the abilities to perform the following functions on accounts and data:
-  * Create
-  * Manipulate (Associate)
-  * Remove
-* Also, all functionality of instructor and student account types
+### [Control Screen](https://github.com/SCCapstone/Swearengineers/wiki/M06:-Detailed-Design#f2)
+* Screen allows for search by category:
+  - Instructor
+  - Class
+  - Student
+* Search results grant permission to preform the following functions on accounts and data:
+  - Create
+  - Manipulate (Associate)
+  - Remove
+* The functionality of instructor and student account types is included
 
 ----
 
-## 6. Devices and Browsers
+## 6. Device and Testing Specifications<a name="e"/>
+
+### Devices
 * All screens of the application should be tested on the following following devices and browsers:
  * PC's
  * Macs
- * Firefox
- * Chrome
+
+### Browsers
+ * Chrome _webkit_
+ * Firefox _moz_
+
+### Aspect Ratio
+* Testing for Tablets and PCs
+  - Range:  4:3 - 16:9
