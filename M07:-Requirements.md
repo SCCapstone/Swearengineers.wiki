@@ -178,10 +178,10 @@
 
 ## Device and Testing Specifications<a name="g"/>
 
-### Devices<a name="g1"/>
-* All screens of the application should be tested on the following following devices and browsers:
- * PC's
- * Macs
+### Testing Devices<a name="g1"/>
+ * PC
+ * Mac
+ * iPad
 
 ### Browsers<a name="g2"/>
  * Chrome _webkit_
@@ -192,11 +192,11 @@
   - Range:  4:3 - 16:9
 
 ### Test Accounts<a name="g4"/>
- * Admin
- * Instructor A
- * Student Associated only with Instructor A
- * Instructor B
- * Student Associated only with Instructor B
+1. Admin
+2. Instructor A
+3. Student Associated only with Instructor A
+4. Instructor B
+5. Student Associated only with Instructor B
 
 &nbsp;
 
