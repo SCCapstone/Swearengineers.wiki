@@ -3,6 +3,21 @@
 &nbsp;
 
 ------
+## 6 November
+### Client Questions
+* Answered some client questions regarding the platform via email.
+
+### Local Data Store Testing
+
+###[Math Features](https://github.com/SCCapstone/Swearengineers/wiki/M07:-Requirements#e3)
+* Working with **[MathJax](https://www.mathjax.org/)**
+
+
+&nbsp;
+
+&nbsp;
+
+------
 ## 31 October
 ### Resolved [Issue 11](https://github.com/SCCapstone/Swearengineers/issues/11) with [Milestone 8 - Architecture](https://github.com/SCCapstone/Swearengineers/wiki/M08:-Architecture)
 * Added images of the PDF and Download Link from Github (as opposed to google docs)
