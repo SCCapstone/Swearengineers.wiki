@@ -1,3 +1,8 @@
+### Nov 7, 2016
+
+Demo: user accounts working.
+
+
 ### Oct 25, 2016
 
 Review. I recommend you use pycharm.
