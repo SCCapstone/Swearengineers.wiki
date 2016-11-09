@@ -1,3 +1,21 @@
+# November 8th
+Got the css loaded in with the registration/login info. Forgot password page links correctly, reset password page links and works correctly too. Pushed my updates to github. Worked on fixing code once it uploaded due to an self-inflicted error. 
+
+# November 7th 
+Decided to break the login/registration page into two different pages. 
+
+# November 6th
+Got a css-stripped, working version of user registration and login. User information stores as it should. Users who have logged in can see an internal webpage.
+
+# November 4th 
+More of the same. Rebuilding the guestbook app to try and implement my own store&retrieve functions. 
+
+# November 3rd
+Looked for prebuilt bootstrap login/register forms. Also began researching webapp2 for usage and template rendering. 
+
+# November 1st
+Built more html. Working more on user login/registration. Research how to use the GAE datastore.
+
 # October 30th 
 Worked on HTML for login page and admin page. Used bootstraps, will update the file tonight/tomorrow.
 
