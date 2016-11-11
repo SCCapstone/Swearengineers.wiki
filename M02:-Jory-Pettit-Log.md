@@ -1,3 +1,6 @@
+# Noveember 11th
+Created template, home, and assignment html pages. Added them into the branch, created a pull request. 
+
 # November 8th
 Got the css loaded in with the registration/login info. Forgot password page links correctly, reset password page links and works correctly too. Pushed my updates to github. Worked on fixing code once it uploaded due to an self-inflicted error. 
 
