@@ -3,6 +3,15 @@
 &nbsp;
 
 ------
+## 12 November
+### Programming
+* Working with Mathjax and js
+
+&nbsp;
+
+&nbsp;
+
+------
 ## 6 November
 ### Client Questions
 * Answered some client questions regarding the platform via email.
