@@ -1,4 +1,7 @@
-# Noveember 11th
+# November 14th
+Added MathJax to my current local branch. Building problem creation page.
+
+# November 11th
 Created template, home, and assignment html pages. Added them into the branch, created a pull request. 
 
 # November 8th
