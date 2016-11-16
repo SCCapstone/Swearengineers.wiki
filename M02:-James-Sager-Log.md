@@ -3,6 +3,20 @@
 &nbsp;
 
 ------
+## 15 November
+### Updated Repo with Problem Page
+* js
+  * MathJax
+  * Delays to refresh live display
+  * Created menu with buttons that **insert LaTeX**
+    * html / css / etc
+
+
+&nbsp;
+
+&nbsp;
+
+------
 ## 12 November
 ### Programming
 * Working with Mathjax and js
