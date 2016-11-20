@@ -1,3 +1,6 @@
+##November 2
+* Began working with database
+
 ##October 24
 * Spoke about making the prototype requirements smaller and easier to have built
 
