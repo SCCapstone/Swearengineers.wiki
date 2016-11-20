@@ -1,3 +1,6 @@
+##November 15
+* Went over everything we have done with project so far. 
+
 ##November 2
 * Began working with database
 
