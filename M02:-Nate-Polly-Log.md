@@ -1,3 +1,6 @@
+##November 20
+* Research how to create unique ID keys for each thing entered into the database
+
 ##November 15
 * Went over everything we have done with project so far. 
 
