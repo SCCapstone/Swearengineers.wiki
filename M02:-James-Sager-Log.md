@@ -9,7 +9,7 @@
 * added smooth load for mathjax buttons
 * updated master with JP's branch
 
-### notes:  next fix should prevent inProblems.html from loading each "save"
+#### notes:  next fix should prevent inProblems.html from loading each "save"
 
 
 
