@@ -3,6 +3,22 @@
 &nbsp;
 
 ------
+## 24 November
+### Worked with JP's StoreProblems Branch
+* re-implemented css fix that keeps inProblems css separate
+* added smooth load for mathjax buttons
+* updated master with JP's branch
+
+### notes:  next fix should prevent inProblems.html from loading each "save"
+
+
+
+
+&nbsp;
+
+&nbsp;
+
+------
 ## 15 November
 ### Updated Repo with Problem Page
 * js
