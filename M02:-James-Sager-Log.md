@@ -5,18 +5,26 @@
 ------
 ## 28 November
 #### CSS UPDATES:
-* fixed template wrapper to extend ummm 92% vertical height
-* minor changes to inProblem css to work with js
+* Fixed template wrapper to extend ummm 92% vertical height
+* Minor changes made to inProblem css to work with js
 
 #### JS UPDATES:
-* added script tags where possible
+* Added script tags where possible
   - the original '$${' notation works, but the characters and latex are sometimes visible on page load
   - using script tags where possible avoids this problem
-* improved the math button load function
+* Improved the math button load function
   - the function wasn't too bad, BUT currently, the page is being reloaded for every click of save.
   - the math buttons now appear umm 350 ms after page load.
   - without the function, the default mathjax load is a bit bouncey.
 
+#### DATASTORE INDEX FIX:
+* Datastore's indexes were not being updated.
+  - Spent a couple hours digging through the documentation to find the appropriate lines to fix the issue:
+```
+        gcloud preview datastore cleanup-indexes ../Swearengineers/index.yaml
+        gcloud preview datastore create-indexes ../Swearengineers/index.yaml
+        gcloud app deploy ../Swearengineers/index.yaml ../Swearengineers/app.yaml
+```
 
 &nbsp;
 
