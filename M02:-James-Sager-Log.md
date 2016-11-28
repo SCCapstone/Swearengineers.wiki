@@ -3,6 +3,26 @@
 &nbsp;
 
 ------
+## 28 November
+#### CSS UPDATES:
+* fixed template wrapper to extend ummm 92% vertical height
+* minor changes to inProblem css to work with js
+
+#### JS UPDATES:
+* added script tags where possible
+  - the original '$${' notation works, but the characters and latex are sometimes visible on page load
+  - using script tags where possible avoids this problem
+* improved the math button load function
+  - the function wasn't too bad, BUT currently, the page is being reloaded for every click of save.
+  - the math buttons now appear umm 350 ms after page load.
+  - without the function, the default mathjax load is a bit bouncey.
+
+
+&nbsp;
+
+&nbsp;
+
+------
 ## 24 November
 ### Worked with JP's StoreProblems Branch
 * re-implemented css fix that keeps inProblems css separate
