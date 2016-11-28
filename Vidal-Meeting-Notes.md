@@ -1,7 +1,10 @@
+### Nov 28, 2016
+
+Demo: can enter math equation, gets converted to pretty mathml, save it.
+
 ### Nov 7, 2016
 
 Demo: user accounts working.
-
 
 ### Oct 25, 2016
 
