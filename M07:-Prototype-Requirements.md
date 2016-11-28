@@ -49,7 +49,7 @@
 * Start A New Assignment
 * Create Problems to assign _(using math interface noted above)_
 * View Student Progress
-* Modify grades, assignments, and due dates
+* [ ] Modify grades, assignments, and due dates
 * ~~Modify associations (when the student joins/leaves the class)~~     
 * ~~Leave feedback on student work~~
 * ~~Upload Assignments~~
