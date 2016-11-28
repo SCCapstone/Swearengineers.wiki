@@ -2,6 +2,8 @@
 
 Demo: can enter math equation, gets converted to pretty mathml, save it.
 
+Start using Issues. It will help you get organized. It is better than updating the Requirements wiki page.
+
 ### Nov 7, 2016
 
 Demo: user accounts working.
