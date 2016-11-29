@@ -1,3 +1,7 @@
+### Nov 29, 2016
+
+Progress report.
+
 ### Nov 28, 2016
 
 Demo: can enter math equation, gets converted to pretty mathml, save it.
