@@ -52,8 +52,7 @@
 
 &nbsp;
 
-## Contact Info
-### Tango Software, LLC
-#### Clara Valtorta, Owner
+## Client Info
+#### Clara Valtorta
 #### cgvaltorta@gmail.com
-#### [Company Website](https://www.facebook.com/tangosoftware)
+#### [Website](https://www.linkedin.com/in/clara-valtorta-2b579a1b)
