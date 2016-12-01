@@ -1,3 +1,15 @@
+# November 29th 
+Issues with deployed version. Spent a few hours trying to trace the issue. 
+
+# November 21st
+Break-through on storing problems. Problems now storing and populating to MyProblems page. Deployed.
+
+# November 20th
+Met with the group. Still discussing on how to get the problems to store.
+
+# November 19th 
+Built MyProblems page. Started working on storing problems.
+
 # November 14th
 Added MathJax to my current local branch. Building problem creation page.
 
