@@ -1,5 +1,11 @@
+##Nov 3rd
+- Working on making certain password requirements when creating a password
+
+##Nov 29th
+- Assigned demo day presentation topics
+
 ##Nov 22nd
--
+- Researching and still working on Unique keys for storing math problems in database
 
 ##Nov 15th
 - Worked on User Problem Storing for database with Matthew
