@@ -1,8 +1,11 @@
+##Nov 22nd
+-
+
 ##Nov 15th
-- 
+- Worked on User Problem Storing for database with Matthew
 
 ##Nov 8th
-- Nothing
+- Began Database work
 
 ##Oct 25th
 - Created a hello world python file. Pushed it to the github. Then edited it and committed and pushed it back. Once Jory edited it I pulled it to my local files.
