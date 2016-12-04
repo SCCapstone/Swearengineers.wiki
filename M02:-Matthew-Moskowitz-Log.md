@@ -1,3 +1,13 @@
+Week of November 28th: Created power point for Milestone 11 presentation earlier in the week, later on edited it for clarity and wrote a speech to go alongside it.
+
+Week of November 21st: Not much accomplished this week, focused on work for other classes.
+
+Week of November 14th: Continued researching adding data store functionality to program, spent time with Austin working on its implementation.
+
+Week of November 7th: Researched interaction of google cloud data stores with python code through Objectify. Later realized this was for Java only and found the NDB library which is the python equivalent of Objectify and instead researched its implementation. 
+
+Week of October 31st: Looked through example programs of google cloud platform which interact with a data store to see how they work in order to apply the same methods to our own code.
+
 Week of October 24th:
 Updated Prototype Requirements sheet to fit changes asked for by professor Vidal. Updated architecture to have an assignment entity.
 
