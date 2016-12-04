@@ -1,5 +1,8 @@
 ##December 4
-* Research to solve problems with entering word problems
+* Help John with coding the new password algorithm fixes
+
+##December 2
+* Research to enter word problems and being able to add spaces
 
 ##November 29
 * Began working on presentation and what to talk about during our demo
