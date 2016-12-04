@@ -4,7 +4,7 @@
 
 ------
 ## 4 December
-## Current Status
+### Current App Status
 
 * Working on various updates to the app
 * I plan to update my log with the changes and deploy the new version on Monday
