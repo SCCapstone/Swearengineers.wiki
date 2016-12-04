@@ -1,3 +1,9 @@
+##December 4
+* Research to solve problems with entering word problems
+
+##November 29
+* Began working on presentation and what to talk about during our demo
+
 ##November 20
 * Research how to create unique ID keys for each thing entered into the database
 
