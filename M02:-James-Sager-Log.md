@@ -3,6 +3,19 @@
 &nbsp;
 
 ------
+## 4 December
+## Current Status
+
+* Working on various updates to the app
+* I plan to update my log with the changes and deploy the new version on Monday
+* The changes should be in place for the demo
+
+
+&nbsp;
+
+&nbsp;
+
+------
 ## 28 November
 #### CSS UPDATES:
 * Fixed template wrapper to extend ummm 92% vertical height
