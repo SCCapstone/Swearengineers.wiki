@@ -1,3 +1,6 @@
+##December 5
+* Go over powerpoint presentation, and what we need to talk about with each slide
+
 ##December 4
 * Help John with coding the new password algorithm fixes
 
