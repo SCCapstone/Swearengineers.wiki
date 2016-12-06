@@ -3,13 +3,13 @@
 &nbsp;
 
 ------
-## 4 December
-### Current App Status
+## 6 December
+### Updates
 
-* Working on various updates to the app
-* I plan to update my log with the changes and deploy the new version on Monday
-* The changes should be in place for the demo
+* Changed the login page and how it works with the rest of the app.
+* Deployed Austin's changes to the password fields
 
+_Time was running out and I didn't get all the updates completed that I was trying to implement._
 
 &nbsp;
 
