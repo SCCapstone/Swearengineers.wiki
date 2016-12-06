@@ -1,3 +1,6 @@
+# December 1st 
+Prepared for presentation. 
+
 # November 29th 
 Issues with deployed version. Spent a few hours trying to trace the issue. 
 
