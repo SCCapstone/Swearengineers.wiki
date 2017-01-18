@@ -1,3 +1,10 @@
+### Jan 18, 2017
+
+For next meeting
+- testing milestone
+- start adding beta features to Issues
+- demo
+
 ### Nov 29, 2016
 
 Progress report.
