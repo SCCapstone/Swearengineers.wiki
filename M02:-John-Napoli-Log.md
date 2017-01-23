@@ -1,3 +1,7 @@
+##Jan 18th
+- Met with Vidal 
+- Worked on Latex Spacing and format problem
+
 ##Dec 3rd
 - Working on making certain password requirements when creating a password
 
