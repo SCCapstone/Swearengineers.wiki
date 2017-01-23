@@ -9,7 +9,7 @@
 &nbsp;
 
 _____
-
+# Matt and Nate
 ## Issue 1:  Testing
 ### Should we have one person focus on testing initially because we don't have much code to currently consider?
 
@@ -31,7 +31,7 @@ _____
 &nbsp;
 
 _____
-
+# Jory and Austin
 ## Issue 2:  Add Authentication and Administration
 * At least three login types
   - Admin
@@ -50,7 +50,7 @@ _____
 &nbsp;
 
 _____
-
+# Nate and James
 ## Issue 3:  Begin Code for Tag Search
 ### The original client request was for a question **Question Pool for Teachers**
 ### Concept
@@ -96,7 +96,7 @@ var tags = '{ "all_tags" : [' +
 &nbsp;
 
 _____
-
+# Austin and Matt
 ## Issue 4:  User Profile / Login Page / Forgot Password
 * Fix Forgot Password link so it cannot be hacked by entering a valid user name
   - Send the link to the appropriate email address
@@ -117,7 +117,7 @@ _____
 &nbsp;
 
 _____
-
+# James and Jory
 ## Issue 5:  Database
 ### Work with DB objects to form a hierarchy
 * Course
