@@ -1,3 +1,9 @@
+# January 23rd 
+First meeting with the group. Discussed updated to-do lists.
+
+# January 18th 
+Met with Vidal. Reviewed hat needed to be done this semester. Planned meeting times with the group.
+
 # December 1st 
 Prepared for presentation. 
 
