@@ -103,6 +103,8 @@ _____
   - Incorporate a security question using a dropdown menu
 * Allow Changing password through the "User Profile Link" after login
   - This will require entering the current password
+* Make the "remember me" cookie work correctly.
+  - Currently it remembers you regardless unless you click logout
 * Make sure _all_ pre-login messages work correctly
   - Consider js alerts for some instead of reloading the page
 * Lower Priority:
