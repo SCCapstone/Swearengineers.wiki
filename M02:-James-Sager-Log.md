@@ -1,3 +1,26 @@
+
+## 23 January
+#### First Group Meeting:
+* Discussing group goals for the month before Beta release
+
+
+&nbsp;
+
+&nbsp;
+
+------
+## 18 Jan
+### First Meeting with Dr.Vidal
+* Overview of testing Milestone
+
+&nbsp;
+
+&nbsp;
+
+------
+# FALL 2016
+
+
 &nbsp;
 
 &nbsp;
