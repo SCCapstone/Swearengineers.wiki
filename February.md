@@ -11,10 +11,9 @@
 _____
 # Matt and Nate
 ## Issue 1:  Testing
-### Should we have one person focus on testing initially because we don't have much code to currently consider?
 
 [Capstone Testing Page](https://cse.sc.edu/capstone/milestone/testing)
-#### Test our functions and general website behavior on various browsers and devices
+#### Test our functions and general website behaviour on various browsers and devices
 1. Pick a testing tool
   - [selenium](http://www.seleniumhq.org/)
   - [casper](http://casperjs.org/)
