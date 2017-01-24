@@ -20,12 +20,7 @@
 &nbsp;
 
 ------
-# FALL 2016     FALL 2016
-
-------
-&nbsp;
-
-&nbsp;
+<h1 align="right"><b>FALL 2016</b></h1>
 
 ------
 ## 6 December
