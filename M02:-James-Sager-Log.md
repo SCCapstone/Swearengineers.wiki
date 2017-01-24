@@ -2,6 +2,8 @@
 ## 23 January
 #### First Group Meeting:
 * Discussing group goals for the month before Beta release
+* Worked on [goal sheet](https://github.com/SCCapstone/Swearengineers/wiki/February-Meeting)
+* Assigned issues from goal sheet after meeting
 
 
 &nbsp;
