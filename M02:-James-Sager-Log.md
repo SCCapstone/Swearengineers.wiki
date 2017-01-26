@@ -1,6 +1,8 @@
 ## 25 January
 #### Started work on Tag Search Issue 31
 * Documented in [issue comment section](https://github.com/SCCapstone/Swearengineers/issues/31)
+* Search has been made global
+* Still needs adjustment for when DB size increases
 
 &nbsp;
 
