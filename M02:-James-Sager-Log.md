@@ -1,3 +1,12 @@
+## 25 January
+#### Started work on Tag Search Issue 31
+* Documented in [issue comment section](https://github.com/SCCapstone/Swearengineers/issues/31)
+
+&nbsp;
+
+&nbsp;
+
+------
 
 ## 23 January
 #### First Group Meeting:
