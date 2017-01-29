@@ -1,5 +1,5 @@
 ##Jan 25th
-
+- Plans for testing were decided 
 
 ##Jan 18th
 - Met with Vidal 
