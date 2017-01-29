@@ -5,6 +5,7 @@
 - Met with Vidal 
 - Worked on Latex Spacing and format problem
 
+#Spring Semster
 
 ##Dec 3rd
 - Working on making certain password requirements when creating a password
