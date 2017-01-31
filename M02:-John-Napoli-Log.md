@@ -1,3 +1,7 @@
+##Feb 1st
+-Had group meeting
+-Talked about how we can resolve issues we have open
+
 ##Jan 25th
 - Plans for testing were decided 
 
