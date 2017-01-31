@@ -1,11 +1,11 @@
-** #SPRING 2017 **
+#SPRING 2017
 
 ##January 27
 * Begin researching Selenium and creating user tests.
 
 ----------------------------------------------------------------------------------
 
-** #FALL 2016 **
+#FALL 2016
 
 ##December 5
 * Go over powerpoint presentation, and what we need to talk about with each slide
