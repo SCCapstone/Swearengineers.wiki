@@ -1,7 +1,7 @@
 
 ----------------------------------------------------------------------------------
 
-**### FALL 2016**
+### FALL 2016 ###
 
 ##December 5
 * Go over powerpoint presentation, and what we need to talk about with each slide
