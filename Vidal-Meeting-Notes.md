@@ -1,5 +1,7 @@
 ### Feb 1, 2017
 
+Nate did not attend, had excuse.
+
 Using Selenium to do behavior testing.
 
 Look into [unit testing](https://cloud.google.com/appengine/docs/python/tools/localunittesting) Use it for your unit testing
