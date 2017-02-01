@@ -1,3 +1,15 @@
+### Feb 1, 2017
+
+Using Selenium to do behavior testing.
+
+Look into [unit testing](https://cloud.google.com/appengine/docs/python/tools/localunittesting) Use it for your unit testing
+
+For next meeting:
+
+- Show that you can run unit test, as per above.
+- Add Beta Features to Issues, associate with Beta milestone.
+- demo
+
 ### Jan 18, 2017
 
 For next meeting
