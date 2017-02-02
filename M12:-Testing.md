@@ -1,1 +1,1 @@
-Selenium
+We decided on using Selenium to do our web application testing for this milestone. 
