@@ -1,3 +1,9 @@
+# February 1st
+Met with Dr. Vidal today and talked about what still needed to be done for the beta release and unit testing. Austin and I met up and talked about the steps we need to take to get everything ready for the beta release. Also talked about how to construct user hierarchy. Planned a 4-5 hour work session with the group for Sunday afternoon. 
+
+# January 27th 
+Looked over some of the potential problems we may run into. Discussed these with Matthew. Discussed possible fixes, will bring up at the next meeting. 
+
 # January 23rd 
 First meeting with the group. Discussed updated to-do lists.
 
