@@ -1,3 +1,4 @@
+## Selenium
 The tool that we decided on using to test our web application is Selenium. It is great for testing all different kinds of languages, such as the python language we decided on using.
 
 
