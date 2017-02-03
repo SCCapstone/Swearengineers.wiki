@@ -3,7 +3,7 @@ The framework that we decided on using to test our web application is Selenium. 
 
 ## **Behavioral Testing**
 
-**Link: ** https://github.com/SCCapstone/Swearengineers/tree/master/TestActions
+**Link:** https://github.com/SCCapstone/Swearengineers/tree/master/TestActions
 
 For the behavioral testing portion, we are testing the login portion, and the adding problems to the database portion of the site.
 
