@@ -1,16 +1,17 @@
 ## Selenium
-The tool that we decided on using to test our web application is Selenium. It is great for testing all different kinds of languages, such as the python language we decided on using.  In order to run the tests through different add ons were needed for each different web browser to test them. So, for example to run it on Google Chrome browser, the driver that was needed to run it was called chromedriver.
+_The tool that we decided on using to test our web application is Selenium. It is great for testing all different kinds of languages, such as the python language we decided on using.  In order to run the tests through different add ons were needed for each different web browser to test them. So, for example to run it on Google Chrome browser, the driver that was needed to run it was called chromedriver._
+
+<br>
 
 ### **[View Our GitHub Testing Folder]( https://github.com/SCCapstone/Swearengineers/tree/master/TestActions)**
 
 <br>
 
-## **Behavioral Tests**
-**1. Log in**
+## **Behavioral Testing**
+###1. Log in
 * A loop that logs into the app
 
-
-**2. Adding Problems**
+###2. Adding Problems
 * This tests the MathJax display library
 * With more problems, we have a better idea of load time behavior
 
