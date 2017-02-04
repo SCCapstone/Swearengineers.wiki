@@ -1,18 +1,24 @@
 ## Selenium
-The tool that we decided on using to test our web application is Selenium. It is great for testing all different kinds of languages, such as the python language we decided on using.
+The tool that we decided on using to test our web application is Selenium. It is great for testing all different kinds of languages, such as the python language we decided on using.  In order to run the tests through different add ons were needed for each different web browser to test them. So, for example to run it on Google Chrome browser, the driver that was needed to run it was called chromedriver.
+
+### **[View Our GitHub Testing Folder]( https://github.com/SCCapstone/Swearengineers/tree/master/TestActions)**
+
+<br>
+
+## **Behavioral Tests**
+**1. Log in**
+* A loop that logs into the app
 
 
+**2. Adding Problems**
+* This tests the MathJax display library
+* With more problems, we have a better idea of load time behavior
 
-## **Behavioral Testing**
-
-**Link:** https://github.com/SCCapstone/Swearengineers/tree/master/TestActions
-
-For the behavioral testing portion, we are testing the login portion, and adding problems to the database portion of the site.
-
-
-In order to run the tests through different add ons were needed for each different web browser to test them. So, for example to run it on Google Chrome browser, the driver that was needed to run it was called chromedriver.
-
-
+<br>
 
 ## Unit Testing
+* We are in the process of creating / acquiring a math function comparison library
+  - This class will compare the equalities like functions such as **x+1 vs 1+x**
+* Because most of the work we currently have completed revolves around the interface and templates, we currently have no unit test to complete at this time.
+* We plan to add unit tests as we move forward
 
