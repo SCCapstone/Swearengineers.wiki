@@ -7,15 +7,28 @@ _The tool that we decided on using to test our web application is Selenium. It i
 
 <br>
 
+----
+
 ## **Behavioral Testing**
 ###1. Log in
+* Completed using Selenium with [ChromeDriver](https://sites.google.com/a/chromium.org/chromedriver/downloads)
 * A loop that logs into the app
 
+
 ###2. Adding Problems
+* Completed with the [Selenium Firefox Addon](https://addons.mozilla.org/en-us/firefox/addon/selenium-ide/)
 * This tests the MathJax display library
-* With more problems, we have a better idea of load time behavior
+* With more problems, we have a better idea of page load time behavior
+
+#### Results:  **150 problems were successfully added to the site's "My Problems"** page
+* MathJax load time is slower, but it's not significant with only 150
+* Will add more problems and create a more diverse test
+
 
 <br>
+
+----
+
 
 ## Unit Testing
 * We are in the process of creating / acquiring a math function comparison library
