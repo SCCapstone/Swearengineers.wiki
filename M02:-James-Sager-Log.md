@@ -1,3 +1,38 @@
+## 3 February
+#### Milestone 12:  Testing
+* Reviewed our progress
+* Added another test and helped Nate edit the wiki
+
+&nbsp;
+
+&nbsp;
+
+------
+
+
+## 1 February
+#### Meeting with Dr.Vidal about Testing
+* We do not have anything to Unit test at this time
+* We are focusing on Behavioral Tests for Milestone 12
+
+&nbsp;
+
+&nbsp;
+
+------
+
+
+## 30 January
+#### Behavioral Testing
+* Reviewed testing platform and attempted test that created problems
+* Group meeting, discussed client email and other issues
+
+&nbsp;
+
+&nbsp;
+
+------
+
 ## 25 January
 #### Started work on Tag Search Issue 31
 * Documented in [issue comment section](https://github.com/SCCapstone/Swearengineers/issues/31)
