@@ -1,7 +1,8 @@
 ## 3 February
 #### Milestone 12:  Testing
 * Reviewed our progress
-* Added another test and helped Nate edit the wiki
+* Added another test adding 150 problems
+* Helped Nate edit the Milestone Wiki
 
 &nbsp;
 
