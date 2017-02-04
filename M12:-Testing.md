@@ -20,7 +20,8 @@ _The tool that we decided on using to test our web application is Selenium. It i
 * This tests the MathJax display library
 * With more problems, we have a better idea of page load time behavior
 
-#### Results:  **150 problems were successfully added to the site's "My Problems"** page
+### [Results](https://github.com/SCCapstone/Swearengineers/blob/master/TestActions/firefox_create_problem_test/test_results.txt):
+####**150 problems were successfully added to the site's "My Problems"** page
 * MathJax load time is slower, but it's not significant with only 150
 * Will add more problems and create a more diverse test
 
@@ -36,3 +37,5 @@ _The tool that we decided on using to test our web application is Selenium. It i
 * Because most of the work we currently have completed revolves around the interface and templates, we currently have no unit test to complete at this time.
 * We plan to add unit tests as we move forward
 
+<br>
+<br>
