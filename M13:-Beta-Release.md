@@ -9,4 +9,23 @@
 - [ ] User can see results of assignment
 
 
-Hierarchy of datastore: User -> Classes -> Assignments -> Problems
+Hierarchy of datastore:   
+
+/******************/  
+/*      User      */  
+/******************/  
+         |  
+        /|\  
+/******************/  
+/*      Class     */  
+/******************/   
+         |  
+        /|\  
+/******************/  
+/*   Assignment   */  
+/******************/   
+         |  
+        /|\  
+/******************/  
+/*    Problem     */  
+/******************/   
