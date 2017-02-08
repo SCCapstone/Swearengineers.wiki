@@ -1,3 +1,15 @@
+<br>
+
+## 7 February
+* Started work on **[Database Feature Issue #33](https://github.com/SCCapstone/Swearengineers/issues/33)**
+* Created New Personal Testing URL and Branch
+
+### [math-quizzes-jeSager](https://math-quizzes-jesager.appspot.com/) &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [jeSager's branch](https://github.com/SCCapstone/Swearengineers/tree/jeSager)
+
+<br>
+
+----
+
 ## 3 February
 #### Milestone 12:  Testing
 * Reviewed our progress
@@ -58,7 +70,7 @@
 &nbsp;
 
 ------
-## 18 Jan
+## 18 January
 ### First Meeting with Dr.Vidal
 * Overview of testing Milestone
 
@@ -69,7 +81,8 @@
 ------
 <h1 align="right"><b>FALL 2016</b></h1>
 
-------
+<br>
+
 ## 6 December
 ### Updates
 
