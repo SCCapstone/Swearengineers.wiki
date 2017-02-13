@@ -1,6 +1,19 @@
 <br>
 
+----
+
+## 12 February
+#### **[Database Feature Issue #33](https://github.com/SCCapstone/Swearengineers/issues/33)**
+* Working explicitly with the js and python for dropdown post / query for the quizzes db object that will be on each page of the site.
+
+<br>
+
+----
+
+
 ## 7 February
+* Reorganized site code and cleaned up the code
+* Added meta tags
 * Started work on **[Database Feature Issue #33](https://github.com/SCCapstone/Swearengineers/issues/33)**
 * Created New Personal Testing URL and Branch
 
