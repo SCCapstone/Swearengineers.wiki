@@ -12,7 +12,7 @@
 * **[Database Issue Progress](https://github.com/SCCapstone/Swearengineers/issues/33)**
   - Create Quiz Button with Modal Dialogue
   - Quiz Filter Dropdown
-- Take a Quiz Page
+  - Take a Quiz Page
 * **[Search Issue Progress](https://github.com/SCCapstone/Swearengineers/issues/31)**
   - Quiz Search Filter
 * **[Password Issue Progress](https://github.com/SCCapstone/Swearengineers/issues/32)**
