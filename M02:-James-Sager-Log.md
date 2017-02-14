@@ -1,5 +1,27 @@
 <br>
 
+### [jeSager's Version of the WebApp](https://math-quizzes-jesager.appspot.com/) &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [jeSager's branch](https://github.com/SCCapstone/Swearengineers/tree/jeSager)
+
+<br>
+
+----
+
+## 13 February
+#### Updated issue comment sections with my progress
+
+* **[Database Issue Progress](https://github.com/SCCapstone/Swearengineers/issues/33)**
+  - Create Quiz Button with Modal Dialogue
+  - Quiz Filter Dropdown
+- Take a Quiz Page
+* **[Search Issue Progress](https://github.com/SCCapstone/Swearengineers/issues/31)**
+  - Quiz Search Filter
+* **[Password Issue Progress](https://github.com/SCCapstone/Swearengineers/issues/32)**
+  - Change Password Modal Dialogue
+
+
+
+<br>
+
 ----
 
 ## 12 February
