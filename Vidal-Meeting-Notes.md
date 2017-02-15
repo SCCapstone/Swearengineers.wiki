@@ -4,6 +4,8 @@ Cannot run unit tests.
 
 I added the needed Beta Feature Issues. This should be done for beta. I assigned them to everyone in the team. Feel free to re-assign as needed.
 
+Demo: Can create a quiz and add questions with latex on it.
+
 For next meeting:
 
 - Show that you can run unit test, as per above
