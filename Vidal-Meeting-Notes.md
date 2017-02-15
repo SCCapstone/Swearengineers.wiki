@@ -2,7 +2,7 @@
 
 Cannot run unit tests.
 
-I added the needed Beta Feature Issues. This should be done for beta.
+I added the needed Beta Feature Issues. This should be done for beta. I assigned them to everyone in the team. Feel free to re-assign as needed.
 
 For next meeting:
 
