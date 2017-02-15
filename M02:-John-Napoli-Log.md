@@ -1,5 +1,5 @@
 ##Feb 15th
--
+-Added a new background for the login page
 
 ##Feb 8th
 -Worked on fixing the valid user name "hack" for logging in
