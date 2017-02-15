@@ -1,3 +1,9 @@
+##Feb 15th
+-
+
+##Feb 8th
+-Worked on fixing the valid user name "hack" for logging in
+
 ##Feb 1st
 -Had group meeting
 -Talked about how we can resolve issues we have open
