@@ -1,3 +1,14 @@
+### Feb 15, 2017
+
+Cannot run unit tests.
+
+I added the needed Beta Feature Issues. This should be done for beta.
+
+For next meeting:
+
+- Show that you can run unit test, as per above
+- demo: Beta release.
+
 ### Feb 1, 2017
 
 Nate did not attend, had excuse.
