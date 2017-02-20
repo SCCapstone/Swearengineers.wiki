@@ -1,3 +1,9 @@
+# February 16th
+Met with Vidal today, introduced the idea of complete user functionality in the sense of teacher/student relationships. Decided to nix the idea of teacher/student and make it so anyone can create a quiz, but only quiz creator/taker can see the results of an individuals quiz. 
+
+#February 12th
+Worked with Austin today on creating a class page. Added it in my branch, going to decide to whether or not to hold off on it until after beta or not. Class page right now only allows for Class creation. Still needs a lot of work. 
+
 # February 1st
 Met with Dr. Vidal today and talked about what still needed to be done for the beta release and unit testing. Austin and I met up and talked about the steps we need to take to get everything ready for the beta release. Also talked about how to construct user hierarchy. Planned a 4-5 hour work session with the group for Sunday afternoon. 
 
