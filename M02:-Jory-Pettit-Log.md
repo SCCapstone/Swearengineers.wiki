@@ -1,3 +1,15 @@
+# February 25th
+Found a way to edit problems without having to create a dedicated page. Took about 4 hours. Spending rest of the day trying to get everything working with James. Everything being quiz creation, taking, results. 
+
+# February 24th 
+Sanitized the deletion method. 
+
+# February 23rd
+Small breakthrough with the deletion. It finally works. Had an issue with the way I was transferring the key from the web page into the python. Roughly 4 hours. 
+
+# February 22nd
+Worked for about 6.5 hours trying to find a solution to deleting problems. Found about 1000 ways to make it not work. 
+
 # February 16th
 Met with Vidal today, introduced the idea of complete user functionality in the sense of teacher/student relationships. Decided to nix the idea of teacher/student and make it so anyone can create a quiz, but only quiz creator/taker can see the results of an individuals quiz. 
 
