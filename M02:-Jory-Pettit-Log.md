@@ -1,5 +1,10 @@
+# February 26th 
+Spending the day trying to get everything finished. So far I've built a Grades model, My Grades page, testing of which is pending upon being able to take the test/quiz. Worked out the logic of how a quiz should be graded, but may restructure, time depending. Made more checks for problem creation. Added in problem difficulty. Reworked the display_message function to be a little more...helpful.
+ 
 # February 25th
 Found a way to edit problems without having to create a dedicated page. Took about 4 hours. Spending rest of the day trying to get everything working with James. Everything being quiz creation, taking, results. 
+
+Edit: Got a reasonable amount of work done. Much more than I thought. James and I left around 6:30.
 
 # February 24th 
 Sanitized the deletion method. 
