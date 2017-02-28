@@ -2,6 +2,32 @@
 
 ### [jeSager's Version of the WebApp](https://math-quizzes-jesager.appspot.com/) &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [jeSager's branch](https://github.com/SCCapstone/Swearengineers/tree/jeSager)
 
+
+
+
+<br>
+
+----
+
+## 25-27 February
+#### Preparing for Beta Release
+* Worked with Python and JS to get the quiz selection dropdown working correctly on the site
+  - Enables quiz selection when creating a problem
+  - Enables quiz selection when searching for problems
+  - Enables quiz selection when taking a quiz
+* Worked with Python and Django templates to begin the grading
+  - Mostly worked on getting user info into the python so it can be managed
+  - Grades can be determined only by exact match
+  - Grades and totals are currently being sent by alerts
+
+#### Managing Repos, Etc
+* Spent a couple hours getting everything that the group was working with was the correct - updated version
+  - Updated the Testing Branch with personal
+  - Merged other Branches together
+* Updated logs
+
+
+
 <br>
 
 ----
