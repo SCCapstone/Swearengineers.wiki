@@ -1,3 +1,10 @@
+### Mar 1, 2017
+
+Can run tests.
+
+Most of the Beta features implemented.
+
+
 ### Feb 15, 2017
 
 Cannot run unit tests.
