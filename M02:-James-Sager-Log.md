@@ -3,6 +3,16 @@
 ### [jeSager's Version of the WebApp](https://math-quizzes-jesager.appspot.com/) &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [jeSager's branch](https://github.com/SCCapstone/Swearengineers/tree/jeSager)
 
 
+<br>
+
+----
+
+## 1 March
+### New Quiz Query
+* Separated different account types by creating a new quiz query
+  - Random users cannot edit or view the answers for quizzes they have not created now
+
+
 
 
 <br>
@@ -19,6 +29,9 @@
   - Mostly worked on getting user info into the python so it can be managed
   - Grades can be determined only by exact match
   - Grades and totals are currently being sent by alerts
+* Made a Ajax testing page that dumps the database
+  - Not sure if it's something we're going to use at this time
+  - Keeping options open
 
 #### Managing Repos, Etc
 * Spent a couple hours getting everything that the group was working with was the correct - updated version
