@@ -9,10 +9,12 @@
 ### Beta Release
 * Made json object from alerts that were previously showing the grading output
   - json is currently stored in the python Grades class
-* Used json to render sane output from quiz submission
+* Used json to render __sane__ output from quiz submission
 * Made output always available to the student and teacher through their respective screens
   - teacher: MyQuizzes
   - student: Home (grades)
+  - Links from these tables are currently urlsafe keys to the grades object
+* Added a Help page with basic info
 * Waited for someone else to do something the night spring break started
   - Died
 
