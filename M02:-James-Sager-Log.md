@@ -2,6 +2,22 @@
 
 ### [jeSager's Version of the WebApp](https://math-quizzes-jesager.appspot.com/) &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [jeSager's branch](https://github.com/SCCapstone/Swearengineers/tree/jeSager)
 
+<br>
+
+----
+## 3 March
+### Beta Release
+* Made json object from alerts that were previously showing the grading output
+  - json is currently stored in the python Grades class
+* Used json to render sane output from quiz submission
+* Made output always available to the student and teacher through their respective screens
+  - teacher: MyQuizzes
+  - student: Home (grades)
+* Waited for someone else to do something the night spring break started
+  - Died
+
+<img width="30%" src="http://thavibe.com/wp-content/uploads/2016/05/RIP.jpg">
+
 
 <br>
 
