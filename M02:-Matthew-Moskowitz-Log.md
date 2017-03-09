@@ -1,8 +1,16 @@
-Week of February 
+Week of March 6th: Spring Break - Nothing accomplished this week.
+
+Week of February 27th: Threw in a quick quiz creation confirmation dialog box. Jory later pointed out it shows up regardless of if a problem gets created so I'll fix it later.
+
+Week of February 20th: Joined Jory in the search for making a way to delete problems, was also met with very minimal success.
+
+Week of February 13th: Nothing accomplished this week.
+
+Week of February 6th: Downloaded and configured Selenium for creation of unit testing code. Watched videos and learned tutorials for unit testing but created a behavioral test instead by mistake. Realized will have to wait awhile before we have much to unit test.
 
 Week of January 30th: Discussed potential problems with current plans for the code with Jory.
 
-Week of January 23rd: Downloaded and configured Selenium for creation of unit testing code. Watched videos and learned tutorials for unit testing but created a behavioral test instead by mistake. Realized will have to wait awhile before we have much to unit test.
+Week of January 23rd: Met with group for the first time this semester, discussed current plans going forward and current progress.
 
 Week of January 16th: Nothing accomplished this week.
 
