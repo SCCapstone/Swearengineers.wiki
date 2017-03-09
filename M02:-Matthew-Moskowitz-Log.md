@@ -1,3 +1,11 @@
+Week of February 
+
+Week of January 30th: Discussed potential problems with current plans for the code with Jory.
+
+Week of January 23rd: Downloaded and configured Selenium for creation of unit testing code. Watched videos and learned tutorials for unit testing but created a behavioral test instead by mistake. Realized will have to wait awhile before we have much to unit test.
+
+Week of January 16th: Nothing accomplished this week.
+
 Week of November 28th: Created power point for Milestone 11 presentation earlier in the week, later on edited it for clarity and wrote a speech to go alongside it.
 
 Week of November 21st: Not much accomplished this week, focused on work for other classes.
