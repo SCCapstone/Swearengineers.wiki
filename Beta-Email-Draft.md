@@ -23,7 +23,7 @@ you like it to be orderable?_
   - _We felt that either creating "courses" or maybe an instructor top-level should
 be one of the next things we implement._
 * **Difficulty Level**:
-  - _We still need to implement the difficulty feature you have described -- this will allow the quizzes to generate dynamically as the quiz taker goes along._
+  - _We still need to implement the difficulty feature you have described -- this will allow the quizzes to generate dynamically as the quiz taker goes along._    
 
 <br>
 ### Concerns?
