@@ -23,14 +23,14 @@ you like it to be orderable?_
   - _We felt that either creating "courses" or maybe an instructor top-level should
 be one of the next things we implement._     
 * **Difficulty Level**:      
-  - _We still need to implement the difficulty feature you have described -- this will allow the quizzes to generate dynamically as the quiz taker goes along._    
+  - _We still need to implement the difficulty feature you have described._
+  - _This requires the quizzes to generate dynamically as the quiz taker goes along._
+* **Instructor Grade Editing**
+  - _Currently, there is no way for the instructor to edit the grade._
 <br>
 
 ### Concerns?
-Please take a few moments and test the app.  If you find something broken, we'd
- like to get that fixed as soon as possible.
-Also, if there are any features you'd like to take precidence please let
- us know so we can be sure we get those things done first.
+Please take a few moments and test the app.  If you find something broken, we'd like to get that fixed as soon as possible.  Also, if there are any features you'd like to take precidence please let us know so we can be sure we get those things done first.
 
 <br>
 <br>
