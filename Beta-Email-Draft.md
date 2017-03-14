@@ -1,4 +1,4 @@
-## Hello from the SwearEngineers!
+# Hello from the SwearEngineers!
 
 _A link to the MathQuizzes Beta Release is below:_     
 <br>
