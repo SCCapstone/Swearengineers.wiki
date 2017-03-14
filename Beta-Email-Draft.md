@@ -12,10 +12,10 @@ There are some bugs we are still working on.
 
 <br>
 
-### Question:     
+### Questions for You:     
 * **How should the questions be ordered?**    
-  - _Would you like it to be random within a specific difficulty level -- or would
-you like it to be orderable?_     
+  - _Would you like it to be random within a specific difficulty level -- or would you like it to be orderable?_ 
+* **Do you want students to be able to see the correct answer when their quiz is graded?**
 <br>
 
 ### What's Next?       
@@ -27,6 +27,10 @@ be one of the next things we implement._
   - _This requires the quizzes to generate dynamically as the quiz taker goes along._
 * **Instructor Grade Editing**
   - _Currently, there is no way for the instructor to edit the grade._
+* **Answer String Comparison**
+  - _Currently, only an exact-character-matched-answer will be marked correct._
+    + "Hello" is not equal to "hello"
+  - _We plan to implement a library that will let "x+1" be equal to "1+x"_
 <br>
 
 ### Concerns?
