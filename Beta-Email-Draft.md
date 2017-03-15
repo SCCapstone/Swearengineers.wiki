@@ -7,7 +7,7 @@ _A link to the MathQuizzes Beta Release is below:_
 <br>
 
 This isn't the final version of the webapp, but it will allow you to see what
- we've been working on and the direction we're headed in.  The app has a very short **[help section](http://math-quizzes-sc.appspot.com/inHelp)** that should explain what features are up and running.
+ we've been working on and the direction we're headed in.  The app has a very short **[help section](http://math-quizzes-sc.appspot.com/inHelp)** that should explain which features are up and running.
 There are some bugs we are still working on.
 
 <br>
