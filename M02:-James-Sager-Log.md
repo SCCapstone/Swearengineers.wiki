@@ -2,6 +2,25 @@
 
 ### [jeSager's Version of the WebApp](https://math-quizzes-jesager.appspot.com/) &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [jeSager's branch](https://github.com/SCCapstone/Swearengineers/tree/jeSager)
 
+
+<br>
+
+----
+## 8-15 March
+### Bug fixes with Issue Number
+* [Created bootstrap alert that stops Python response #53](https://github.com/SCCapstone/Swearengineers/issues/53)
+* [Changed js alert to embedded bootstrap one #52](https://github.com/SCCapstone/Swearengineers/issues/52)
+* [Fixed dropdown label issue #51](https://github.com/SCCapstone/Swearengineers/issues/51)
+* [Fixed Space issue from both input and all output fields #48](https://github.com/SCCapstone/Swearengineers/issues/48)
+* [Fixed broken app index #49](https://github.com/SCCapstone/Swearengineers/issues/49)
+### Beta Email
+* Created a beta email draft for review
+* Sent 3-15-17
+### Austin's Update
+* Tested Austin's sympy update locally
+* Deployed it on the jesager test server
+
+
 <br>
 
 ----
