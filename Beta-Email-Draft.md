@@ -33,7 +33,7 @@ be one of the next things we implement._
   - _We plan to implement a library that will let "x+1" be equal to "1+x"_
 <br>
 
-### Concerns?
+### Any Concerns?
 Please take a few moments and test the app.  If you find something broken, we'd like to get that fixed as soon as possible.  Also, if there are any features you'd like to take precidence please let us know so we can be sure we get those things done first.
 
 <br>
