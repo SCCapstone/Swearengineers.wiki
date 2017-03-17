@@ -11,7 +11,7 @@ Feel free to change the order here; add and remove.
     unfiltered.
       + If each instructor has one quiz and there are 100 instructors,
         students will need to go through 100 quizzes to find the one they should
-        take or rely souly on an email.
+        take or rely solely on an email.
   - I'm assuming you want this, because I believe you noted that you would like
     the instructor to add the student.  Without a course, what are you adding
     them to?  Maybe an email list?
@@ -57,17 +57,14 @@ Feel free to change the order here; add and remove.
 ### 6. Latex on the Solution Field on the Create Problems page
    - This is something that we will need to use the sympy library for again.
    - We haven't completed any research into finding the correct library function
-     to accomplishing this, but it should be something we can do.
+     to accomplishing this, but it _should_ be something we can do.
 
 ### 7. Problem Formatting Options
    - When you let the application accept code ( as in an html tag like "br" )
-     it oppens the application up to allowing people to people being able to
+     it opens the application up to allowing people to people being able to
      insert the "script" tag as well.  Which is generally something you do not
-     want on the website (to have users be able to send malicous scripts).
+     want on the website (to have users be able to send malicious scripts).
    - [Markdown](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet)
      is probably a better option, but more research will have to be done to find
      exactly what will be best for your site.
-
-
-
 
