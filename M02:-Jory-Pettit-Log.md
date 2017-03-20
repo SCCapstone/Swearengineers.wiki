@@ -1,3 +1,6 @@
+#March 18th 
+Talked with Matthew about having a dedicated account page. Page currently in a modal format. Page will be used for reviewing account information, changing password/email/etc. 
+
 # February 26th 
 Spending the day trying to get everything finished. So far I've built a Grades model, My Grades page, testing of which is pending upon being able to take the test/quiz. Worked out the logic of how a quiz should be graded, but may restructure, time depending. Made more checks for problem creation. Added in problem difficulty. Reworked the display_message function to be a little more...helpful.
  
