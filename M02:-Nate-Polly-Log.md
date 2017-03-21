@@ -1,9 +1,9 @@
 #**SPRING 2017**
 
-###February 3
+## February 3
 * Create the Wiki page for unit and behavioral testing
 
-###January 27
+## January 27
 * Begin researching Selenium and creating user tests.
 
 
@@ -13,76 +13,76 @@
 
 #**FALL 2016**
 
-###December 5
+## December 5
 * Go over powerpoint presentation, and what we need to talk about with each slide
 
-###December 4
+## December 4
 * Help John with coding the new password algorithm fixes
 
-###December 2
+## December 2
 * Research to enter word problems and being able to add spaces
 
-###November 29
+## November 29
 * Began working on presentation and what to talk about during our demo
 
-###November 20
+## November 20
 * Research how to create unique ID keys for each thing entered into the database
 
-###November 15
+## November 15
 * Went over everything we have done with project so far. 
 
-###November 2
+## November 2
 * Began working with database
 
-###October 24
+## October 24
 * Spoke about making the prototype requirements smaller and easier to have built
 
-###October 20
+## October 20
 * Continued practicing with Python programs
 
-###October 18
+## October 18
 * Ran through the google tutorials
 
-###October 13
+## October 13
 * Research and practice with google app frameworks on website
 
-###October 11
+## October 11
 * Helped discuss the prototype requirements page
 * Continued research python language
 
-###October 8
+## October 8
 * Continued researching the python language
 * Researching and practicing with the google app frameworks
 
-###October 4
+## October 4
 * Created the requirements page to our project
 * Discussed next steps of project with group
 
-###September 28
+## September 28
 * Started researching the python language
 * Built some simple applications for practice such as the "Hello, World" application
 
-###September 27
+## September 27
 * Continued working on and finishing the detailed designs for our group
 * Decided on using python as our programming language for the project
 
-###September 25
+## September 25
 * Started on our detailed designs using JustInMind
 
-###September 20
+## September 20
 * Brainstormed ideas of rough sketches
 * Developed some rough sketch designs
 
-###September 13
+## September 13
 * Helped develop the the Project Description
 * Skyped with Clara Valtorta and discussed what she wanted to have done on the project
 * Discussed the personas with group to add on wiki
 
-###September 6
+## September 6
 * Reviewed over email James typed before sending to the client
 
-###September 5
+## September 5
 * Added milestones to our github account. Added up to milestone 11
 
-###August 30
+## August 30
 * We met in library and completed the first and second milestones.
