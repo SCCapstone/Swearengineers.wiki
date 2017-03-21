@@ -1,5 +1,14 @@
 #**SPRING 2017**
 
+## February 
+
+## February 17
+* Discussed the user accounts with the group and Dr. Vidal about not having separate users
+* Decided on allowing all users to create quizzes
+
+## February 8
+* Nothing
+
 ## February 3
 * Create the Wiki page for unit and behavioral testing
 
