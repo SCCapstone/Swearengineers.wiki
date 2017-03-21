@@ -1,5 +1,8 @@
 #**SPRING 2017**
 
+## March 11
+* Still working on the unit testing portion, trying to figure out how to make it work
+
 ## February 25
 * Work on Beta Release items
 * Trying to solve the unit testing portion to make problems solvable for x + 1 = 1 + x
