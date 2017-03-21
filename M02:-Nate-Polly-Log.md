@@ -1,6 +1,8 @@
 #**SPRING 2017**
 
-## February 
+## February 25
+* Work on Beta Release items
+* Trying to solve the unit testing portion to make problems solvable for x + 1 = 1 + x
 
 ## February 17
 * Discussed the user accounts with the group and Dr. Vidal about not having separate users
