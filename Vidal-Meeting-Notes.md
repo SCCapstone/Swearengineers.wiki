@@ -1,3 +1,8 @@
+### Mar 22, 2017
+
+Discussed RC1 issues. Team agrees to work on them.
+
+
 ### Mar 1, 2017
 
 Can run tests.
