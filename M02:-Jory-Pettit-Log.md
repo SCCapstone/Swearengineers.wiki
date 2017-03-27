@@ -1,4 +1,7 @@
-#March 18th 
+# March 24th - 26th
+Rebuilt the Create/My Classes pages. Added in functionality to join a class, see classes you are a part of, and classes you own. Still working on editing class details and deleting a class. 
+
+# March 18th 
 Talked with Matthew about having a dedicated account page. Page currently in a modal format. Page will be used for reviewing account information, changing password/email/etc. 
 
 # February 26th 
