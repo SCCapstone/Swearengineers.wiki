@@ -1,3 +1,20 @@
+##Mar 22nd
+- Still working on expression comparison 
+
+##Mar 15th
+- Choose library called Sympy
+
+##Mar 8th
+- Spring break
+- Should have worked but Macs and beach water doesn't go well together
+
+##Mar 1st
+- Found math library, but had C code so still searching
+
+##Feb 22th
+- Changed out the wrong answer image
+- Started searching for a math expression library
+
 ##Feb 15th
 -Added a new background for the login page
 
