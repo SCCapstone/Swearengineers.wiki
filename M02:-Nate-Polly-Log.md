@@ -1,4 +1,4 @@
-#**SPRING 2017**
+# Spring 2017
 
 ## March 11
 * Still working on the unit testing portion, trying to figure out how to make it work
