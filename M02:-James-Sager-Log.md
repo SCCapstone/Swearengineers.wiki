@@ -6,6 +6,21 @@
 <br>
 
 ----
+## 1-10 April
+### Issues and features as Noted in preparation for RC1 Release
+* Implemented User Account Types
+  - Created Screen for Teachers to Add Students
+  - Added 'assign quiz' button that will release a quiz to students
+* Worked with JP's Courses and implemented them with Account Types
+  - added course selection menu to the fixed navbar
+* Added all quiz problems to the Edit Problem page so that problems can be ordered in the future
+  - enabled delete from problem creation page
+  - enabled edit from problem creation page
+* Currently working to enable the viewing of quiz results within the new feature-set
+
+<br>
+
+----
 ## 8-15 March
 ### Bug fixes with Issue Number
 * [Created bootstrap alert that stops Python response #53](https://github.com/SCCapstone/Swearengineers/issues/53)
@@ -36,9 +51,6 @@
 * Added a Help page with basic info
 * Waited for someone else to do something the night spring break started
   - Died
-
-<img width="30%" src="http://thavibe.com/wp-content/uploads/2016/05/RIP.jpg">
-
 
 <br>
 
