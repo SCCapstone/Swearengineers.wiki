@@ -1,3 +1,9 @@
+##Apr 5th
+- Testing possible equations that could cause the code to break.
+
+##Mar 29th
+- Finished up all problems with grading using the expression comparison.
+
 ##Mar 22nd
 - Still working on expression comparison 
 
