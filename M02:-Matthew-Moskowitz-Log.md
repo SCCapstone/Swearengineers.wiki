@@ -1,4 +1,4 @@
-Week of April 10th: Recent updates to the source code fixed my problem for me, allowing me to continue adding to Unit Testing. Unit testing is now focused on the SymPy library comparisons to better check if there are combinations which break the function.
+Week of April 10th: Recent updates to the source code fixed my problem for me, allowing me to continue adding to Unit Testing. Unit testing is now focused on the SymPy library comparisons to better check if there are combinations which break the function. Also performing general checks for bugs in code and ways to fix them.
 
 Week of April 3rd: Continued adding to Unit Testing code to encapsulate new functionality as it is added to the website, ran into a problem with grabbing the quiz creation dialog box though.
 
