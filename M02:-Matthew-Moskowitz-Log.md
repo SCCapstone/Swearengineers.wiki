@@ -1,3 +1,13 @@
+Week of April 10th: Recent updates to the source code fixed my problem for me, allowing me to continue adding to Unit Testing. Unit testing is now focused on the SymPy library comparisons to better check if there are combinations which break the function.
+
+Week of April 3rd: Continued adding to Unit Testing code to encapsulate new functionality as it is added to the website, ran into a problem with grabbing the quiz creation dialog box though.
+
+Week of March 27th: Nothing accomplished this week.
+
+Week of March 20th: Completed password reset function, also found bug in account generation in the process where user data is stored. The user's last name was not being stored but I fixed it.
+
+Week of March 13th: Began working on a password reset function in addition to an account page to house the password reset page.
+
 Week of March 6th: Spring Break - Nothing accomplished this week.
 
 Week of February 27th: Threw in a quick quiz creation confirmation dialog box. Jory later pointed out it shows up regardless of if a problem gets created so I'll fix it later.
