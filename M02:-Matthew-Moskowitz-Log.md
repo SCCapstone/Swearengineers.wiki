@@ -1,4 +1,4 @@
-Week of April 10th: Recent updates to the source code fixed my problem for me, allowing me to continue adding to Unit Testing. Unit testing is now focused on the SymPy library comparisons to better check if there are combinations which break the function. Also performing general checks for bugs in code and ways to fix them.
+Week of April 10th: Recent updates to the source code fixed my problem for me, allowing me to continue adding to Unit Testing. Unit testing is now focused on the SymPy library comparisons to better check if there are combinations which break the function. Also performing general checks for bugs in code and ways to fix them. Performing QA testing for the group TeamTriton, finding and recording them in their repository.
 
 Week of April 3rd: Continued adding to Unit Testing code to encapsulate new functionality as it is added to the website, ran into a problem with grabbing the quiz creation dialog box though.
 
@@ -18,7 +18,7 @@ Week of February 13th: Nothing accomplished this week.
 
 Week of February 6th: Downloaded and configured Selenium for creation of unit testing code. Watched videos and learned tutorials for unit testing but created a behavioral test instead by mistake. Realized will have to wait awhile before we have much to unit test.
 
-Week of January 30th: Discussed potential problems with current plans for the code with Jory.
+Week of January 30th: Discussed potential problems with current plans for the code with Jory. Began brainstorming ways to get past them.
 
 Week of January 23rd: Met with group for the first time this semester, discussed current plans going forward and current progress.
 
