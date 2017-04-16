@@ -1,3 +1,6 @@
+# April 10th and 12th
+Debugging. 
+
 # March 24th - 26th
 Rebuilt the Create/My Classes pages. Added in functionality to join a class, see classes you are a part of, and classes you own. Still working on editing class details and deleting a class. 
 
