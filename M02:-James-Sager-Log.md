@@ -2,6 +2,21 @@
 
 ### [jeSager's Version of the WebApp](https://math-quizzes-jesager.appspot.com/) &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [jeSager's branch](https://github.com/SCCapstone/Swearengineers/tree/jeSager)
 
+<br>
+
+----
+## 10 - 17 April
+### Closed several issues related to RC1
+* [Issue #54 design-placement](https://github.com/SCCapstone/Swearengineers/issues/54)
+* [Issue #72 settings page error redirect](https://github.com/SCCapstone/Swearengineers/issues/72)
+* [Issue #75 jquery linking over https](https://github.com/SCCapstone/Swearengineers/issues/75)
+* [Issue #76 crash with no quiz](https://github.com/SCCapstone/Swearengineers/issues/76)
+* [Issue #78 Sympy Compare](https://github.com/SCCapstone/Swearengineers/issues/78)
+* [Issue #80 Sympy Compare](https://github.com/SCCapstone/Swearengineers/issues/80)
+* [Issue #81 Sympy Compare](https://github.com/SCCapstone/Swearengineers/issues/81)
+
+
+
 
 <br>
 
