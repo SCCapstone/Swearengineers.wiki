@@ -1,5 +1,22 @@
 # Spring 2017
 
+## April 17
+* Able to get back up and running
+* re downloaded our github repo
+* Restarted with the dynamic quiz feature from James new update
+
+## April 10
+* Computer crashed and lost any work to do with app
+
+## April 8 
+* Begin working with the dynamic quiz feature
+
+## March 29
+* Figure out the way the dynamic quizzing will work
+
+## March 20
+* Nothing
+
 ## March 11
 * Still working on the unit testing portion, trying to figure out how to make it work
 
