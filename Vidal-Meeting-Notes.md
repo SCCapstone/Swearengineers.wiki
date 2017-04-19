@@ -1,3 +1,9 @@
+### Apr 19, 2017
+
+Some open issues remain. We discussed the remaining issues.
+
+
+
 ### Mar 22, 2017
 
 Discussed RC1 issues. Team agrees to work on them.
