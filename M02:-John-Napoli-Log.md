@@ -1,3 +1,11 @@
+# Apr 19th
+- Started working on dynamic quiz generation
+- Fixed Bug
+- Discovered Bug missed by other group checking due to new quiz assigned to student over writing the previous quiz questions 
+
+# Apr 12th
+- I have the problems posting to the quiz one by one
+
 # Apr 5th
 - Testing possible equations that could cause the code to break.
 
