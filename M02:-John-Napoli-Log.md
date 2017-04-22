@@ -2,6 +2,9 @@
 - Started working on dynamic quiz generation
 - Fixed Bug
 - Discovered Bug missed by other group checking due to new quiz assigned to student over writing the previous quiz questions 
+- Discovered Bug that would cause page to fail
+- Made Demo Video with Matthew
+
 
 # Apr 12th
 - I have the problems posting to the quiz one by one
@@ -19,8 +22,7 @@
 - Choose library called Sympy
 
 # Mar 8th
-- Spring break
-- Should have worked but Macs and beach water doesn't go well together
+- Library Research
 
 # Mar 1st
 - Found math library, but had C code so still searching
