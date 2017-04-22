@@ -1,5 +1,11 @@
 # Spring 2017
 
+## April 22
+* Work on coding some of the issues still open
+
+## April 21
+* Work over presentation before presenting
+
 ## April 17
 * Able to get back up and running
 * re downloaded our github repo
