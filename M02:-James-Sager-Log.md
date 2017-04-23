@@ -5,7 +5,7 @@
 <br>
 
 ----
-## 28 April
+## 23 April
 * Died
 <br>
 
