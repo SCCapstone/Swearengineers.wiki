@@ -5,6 +5,16 @@
 <br>
 
 ----
+## 28 April
+* Died
+<br>
+
+![](http://astoriedcareer.com/rip.gif)
+
+
+<br>
+
+----
 ## 10 - 17 April
 ### Closed several issues related to RC1
 * [Issue #54 design-placement](https://github.com/SCCapstone/Swearengineers/issues/54)
