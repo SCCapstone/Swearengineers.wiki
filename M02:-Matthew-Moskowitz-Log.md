@@ -1,4 +1,4 @@
-Week of April 17th: Fixed quiz result page not displaying completion time and date. As of Tuesday attempting to make it display the correct timezone. (Update later on tuesday): Finally fixed it so it displays the right timezone.
+Week of April 17th: Fixed quiz result page not displaying completion time and date. As of Tuesday attempting to make it display the correct timezone. (Update later on tuesday): Finally fixed it so it displays the right timezone. Met with Austin and filmed the demo video. Found a bug where a quiz would overwrite another quizzes questions, also found a bug where not having a course selected and adding students to it crashed the site. 
 
 Week of April 10th: Recent updates to the source code fixed my problem for me, allowing me to continue adding to Unit Testing. Unit testing is now focused on the SymPy library comparisons to better check if there are combinations which break the function. Also performing general checks for bugs in code and ways to fix them. Performing QA testing for the group TeamTriton, finding and recording them in their repository.
 
