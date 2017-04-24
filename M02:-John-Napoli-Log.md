@@ -4,7 +4,7 @@
 - Teachers can change question difficulty on quiz from home page using slider
 - Bug fix for names of quizzes 
 - Dates for release, assigned, and taken quizzes show dates with Month, Day, Year
-
+- Issues 87,58, 56
 # Apr 19th
 - Started working on dynamic quiz generation
 - Fixed Bug
