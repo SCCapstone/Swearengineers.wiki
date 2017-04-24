@@ -1,3 +1,10 @@
+# Apr 23th
+- Quiz cannot be changed once assigned
+- Edit button makes wrong answer correct or correct to wrong
+- Teachers can change question difficulty on quiz from home page
+- Bug fix for names of quizzes 
+- Dates for release, assigned, and taken quizzes show dates with Month, Day, Year
+
 # Apr 19th
 - Started working on dynamic quiz generation
 - Fixed Bug
