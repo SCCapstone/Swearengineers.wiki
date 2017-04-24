@@ -5,6 +5,10 @@
 - Bug fix for names of quizzes 
 - Dates for release, assigned, and taken quizzes show dates with Month, Day, Year
 - Issues 87,58, 56
+
+# Apr 21st
+- We presented out project today. Meet up a few hours in advance to practice it.
+
 # Apr 19th
 - Started working on dynamic quiz generation
 - Fixed Bug
