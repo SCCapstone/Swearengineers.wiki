@@ -1,3 +1,11 @@
+# April 24th 
+Last minute fixes and video (re)creation. 
+
+# April 21st
+Presentation today. Met up with everyone and made a powerpoint. We rehearsed several times. 
+
+Post-presentation: I nailed it. 
+
 # April 10th and 12th
 Debugging. 
 
