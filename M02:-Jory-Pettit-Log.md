@@ -1,5 +1,5 @@
 # April 24th 
-Last minute fixes and video (re)creation. 
+Last minute fixes and video (re)creation. AND: Austin and I worked quite diligently to get the dynamic quizzes up and running. Fixed several bugs that came along with the new implementation. Austin recorded and did voice over for video, then we added it to the home page. Merged with master and released 1.0 with no known bugs. 
 
 # April 21st
 Presentation today. Met up with everyone and made a powerpoint. We rehearsed several times. 
