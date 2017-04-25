@@ -1,3 +1,9 @@
+# Apr 24th
+- Jory and I worked on extremely fast to get dynamic quizzes working. Fixed several bugs that we came in contact with on the way
+- I had to remake a new demo video implementing the new feature
+- Added video to homepage
+- Merged to master
+- Released 1.0 just in time 
 # Apr 23th
 - Quiz cannot be changed once assigned
 - Edit button makes wrong answer correct or correct to wrong
@@ -14,7 +20,6 @@
 - Fixed Bug
 - Discovered Bug missed by other group checking due to new quiz assigned to student over writing the previous quiz questions 
 - Discovered Bug that would cause page to fail
-- Made Demo Video with Matthew
 
 
 # Apr 12th
