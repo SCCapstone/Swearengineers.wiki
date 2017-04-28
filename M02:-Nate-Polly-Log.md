@@ -1,5 +1,9 @@
 # Spring 2017
 
+## April 23
+* Code the problems database into the App
+* Made it possible to copy questions form one quiz to another quiz from his new tab created
+
 ## April 22
 * Work on coding some of the issues still open
 
